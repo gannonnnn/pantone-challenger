@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "evidence_images_checked": 86,
+  "extracted_swatches_checked": 438,
+  "candidate_count_checked": 87,
+  "candidate_evidence_records_checked": 149,
+  "rule": "Every extracted and candidate HEX must exist in decoded source pixels."
+}
