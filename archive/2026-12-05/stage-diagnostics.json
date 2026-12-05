@@ -1,0 +1,1779 @@
+{
+  "creation": {
+    "attempted_sources": 9,
+    "captured_sources": 5,
+    "admitted_sources": 1,
+    "current_sources": 1,
+    "undated_sources": [
+      "droga5",
+      "kvadrat",
+      "whitney-exhibitions",
+      "wieden-kennedy"
+    ],
+    "stale_sources": [],
+    "collection_failures": [
+      {
+        "source_id": "maharam",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "musicbrainz-new-albums",
+        "status": "error"
+      },
+      {
+        "source_id": "ogilvy",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "pentagram",
+        "status": "no_eligible_region"
+      }
+    ],
+    "admission": [
+      {
+        "source_id": "droga5",
+        "region_id": "droga5-f01-r01",
+        "registry_source_id": "droga5",
+        "signal_stage": "creation",
+        "source_url": "https://droga5.com/work/15088",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 0,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "droga5",
+        "region_id": "droga5-f01-r02",
+        "registry_source_id": "droga5",
+        "signal_stage": "creation",
+        "source_url": "https://droga5.com/work/coors-light-coors-light",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 1,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "kvadrat",
+        "region_id": "kvadrat-f01-r01",
+        "registry_source_id": "kvadrat",
+        "signal_stage": "creation",
+        "source_url": "https://www.kvadrat.dk/en/products/sales-material",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 3,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "kvadrat",
+        "region_id": "kvadrat-f01-r02",
+        "registry_source_id": "kvadrat",
+        "signal_stage": "creation",
+        "source_url": "https://www.kvadrat.dk/en/products/roller-blinds-textiles",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "kvadrat",
+        "region_id": "kvadrat-f01-r03",
+        "registry_source_id": "kvadrat",
+        "signal_stage": "creation",
+        "source_url": "https://www.kvadrat.dk/en/products/roller-blinds-hardware",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "poster-house",
+        "region_id": "poster-house-f01-r01",
+        "registry_source_id": "poster-house",
+        "signal_stage": "creation",
+        "source_url": "https://posterhouse.org/exhibition/just-say-nyet-the-soviet-battle-against-booze/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 3,
+        "reasons": [
+          "Evidence date is within the 45-day current window."
+        ]
+      },
+      {
+        "source_id": "poster-house",
+        "region_id": "poster-house-f01-r02",
+        "registry_source_id": "poster-house",
+        "signal_stage": "creation",
+        "source_url": "https://posterhouse.org/exhibition/sculpting-sound-gunther-kiesers-music-posters/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 45-day current window."
+        ]
+      },
+      {
+        "source_id": "poster-house",
+        "region_id": "poster-house-f01-r03",
+        "registry_source_id": "poster-house",
+        "signal_stage": "creation",
+        "source_url": "https://nassaumuseum.org/exhibitions/ny-glamor/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Evidence date is within the 45-day current window."
+        ]
+      },
+      {
+        "source_id": "whitney-exhibitions",
+        "region_id": "whitney-exhibitions-f01-r01",
+        "registry_source_id": "whitney-exhibitions",
+        "signal_stage": "creation",
+        "source_url": "https://whitney.org/exhibitions",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "whitney-exhibitions",
+        "region_id": "whitney-exhibitions-f01-r02",
+        "registry_source_id": "whitney-exhibitions",
+        "signal_stage": "creation",
+        "source_url": "https://whitney.org/exhibitions",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "whitney-exhibitions",
+        "region_id": "whitney-exhibitions-f01-r03",
+        "registry_source_id": "whitney-exhibitions",
+        "signal_stage": "creation",
+        "source_url": "https://whitney.org/exhibitions",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "wieden-kennedy",
+        "region_id": "wieden-kennedy-f01-r01",
+        "registry_source_id": "wieden-kennedy",
+        "signal_stage": "creation",
+        "source_url": "https://www.wk.com/work/lego-everybody-wants-a-piece",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "wieden-kennedy",
+        "region_id": "wieden-kennedy-f01-r02",
+        "registry_source_id": "wieden-kennedy",
+        "signal_stage": "creation",
+        "source_url": "https://www.wk.com/work/doordash-not-that-dramatic",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "wieden-kennedy",
+        "region_id": "wieden-kennedy-f01-r03",
+        "registry_source_id": "wieden-kennedy",
+        "signal_stage": "creation",
+        "source_url": "https://www.wk.com/work/absolut-tabasco",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      }
+    ]
+  },
+  "distribution": {
+    "attempted_sources": 43,
+    "captured_sources": 27,
+    "admitted_sources": 25,
+    "current_sources": 15,
+    "undated_sources": [
+      "american-express",
+      "apple",
+      "coca-cola",
+      "disney-plus",
+      "ebay-web",
+      "epic-games-store",
+      "ikea",
+      "london-design-festival",
+      "nike",
+      "samsung",
+      "starbucks"
+    ],
+    "stale_sources": [
+      "colossal-rss",
+      "creative-boom-rss",
+      "itunes-new-music"
+    ],
+    "collection_failures": [
+      {
+        "source_id": "adidas",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "chairish",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "delta",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "depop",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "etsy-web",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "ford",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "herman-miller",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "its-nice-that-rss",
+        "status": "error"
+      },
+      {
+        "source_id": "itunes-new-films",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "lululemon",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "netflix",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "playstation",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "sephora",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "uniqlo",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "west-elm",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "zara",
+        "status": "no_eligible_region"
+      }
+    ],
+    "admission": [
+      {
+        "source_id": "adobe",
+        "region_id": "adobe-f02-r01",
+        "registry_source_id": "adobe",
+        "signal_stage": "distribution",
+        "source_url": "https://blog.adobe.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "airbnb",
+        "region_id": "airbnb-f02-r01",
+        "registry_source_id": "airbnb",
+        "signal_stage": "distribution",
+        "source_url": "https://news.airbnb.com/",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "airbnb",
+        "region_id": "airbnb-f02-r02",
+        "registry_source_id": "airbnb",
+        "signal_stage": "distribution",
+        "source_url": "https://news.airbnb.com/pools-spas-and-cabanas-are-now-bookable-on-airbnb-with-resortpass",
+        "temporal_status": "baseline_only_stale",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 2,
+        "reasons": [
+          "Benchmark creative is 3 days old and can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "airbnb",
+        "region_id": "airbnb-f02-r03",
+        "registry_source_id": "airbnb",
+        "signal_stage": "distribution",
+        "source_url": "https://news.airbnb.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "american-express",
+        "region_id": "american-express-f02-r01",
+        "registry_source_id": "american-express",
+        "signal_stage": "distribution",
+        "source_url": "https://www.americanexpress.com/en-us/newsroom/",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "american-express",
+        "region_id": "american-express-f02-r02",
+        "registry_source_id": "american-express",
+        "signal_stage": "distribution",
+        "source_url": "https://www.americanexpress.com/en-us/newsroom/",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "american-express",
+        "region_id": "american-express-f02-r03",
+        "registry_source_id": "american-express",
+        "signal_stage": "distribution",
+        "source_url": "https://www.americanexpress.com/en-us/newsroom/",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "apple",
+        "region_id": "apple-f01-r01",
+        "registry_source_id": "apple",
+        "signal_stage": "distribution",
+        "source_url": "https://www.apple.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 0,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "apple",
+        "region_id": "apple-f01-r02",
+        "registry_source_id": "apple",
+        "signal_stage": "distribution",
+        "source_url": "https://www.apple.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 1,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "apple",
+        "region_id": "apple-f01-r03",
+        "registry_source_id": "apple",
+        "signal_stage": "distribution",
+        "source_url": "https://www.apple.com/us/shop/goto/store",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 1,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "benjamin-moore",
+        "region_id": "benjamin-moore-f01-r01",
+        "registry_source_id": "benjamin-moore",
+        "signal_stage": "distribution",
+        "source_url": "https://www.benjaminmoore.com/en-us/paint-colors",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "benjamin-moore",
+        "region_id": "benjamin-moore-f01-r02",
+        "registry_source_id": "benjamin-moore",
+        "signal_stage": "distribution",
+        "source_url": "https://www.benjaminmoore.com/en-us/paint-colors",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "benjamin-moore",
+        "region_id": "benjamin-moore-f01-r03",
+        "registry_source_id": "benjamin-moore",
+        "signal_stage": "distribution",
+        "source_url": "https://www.benjaminmoore.com/en-us/paint-colors",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "chase",
+        "region_id": "chase-f02-r01",
+        "registry_source_id": "chase",
+        "signal_stage": "distribution",
+        "source_url": "https://secure.chase.com/web/oao/application/card?cfgCode=PREAPPROVEDCONCC_REACT&flowVersion=REACT&cellCode=6MP6&jp_aid_a=T_88267&jp_aid_p=chasehome_3/trip1#/origination/preapproved/index/index",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 3,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "chase",
+        "region_id": "chase-f02-r02",
+        "registry_source_id": "chase",
+        "signal_stage": "distribution",
+        "source_url": "https://www.chase.com/personal/mortgage/closing-guarantee?SourceCode=CPCG01&jp_aid_a=T_96471&jp_aid_p=chasehome_3/trip2",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Only a minor image change was observed; no new creative is established."
+        ]
+      },
+      {
+        "source_id": "chase",
+        "region_id": "chase-f02-r03",
+        "registry_source_id": "chase",
+        "signal_stage": "distribution",
+        "source_url": "https://account.chase.com/consumer/banking/secure-banking-offer?jp_aid_a=T_99087&jp_aid_p=chasehome_3/trip3",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Only a minor image change was observed; no new creative is established."
+        ]
+      },
+      {
+        "source_id": "coca-cola",
+        "region_id": "coca-cola-f01-r01",
+        "registry_source_id": "coca-cola",
+        "signal_stage": "distribution",
+        "source_url": "https://www.coca-cola.com/us/en/offerings/holiday",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "coca-cola",
+        "region_id": "coca-cola-f01-r02",
+        "registry_source_id": "coca-cola",
+        "signal_stage": "distribution",
+        "source_url": "https://www.coca-cola.com/us/en/offerings/holiday",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 3,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "publisher:colossal-rss",
+        "region_id": "colossal-rss-item-001",
+        "registry_source_id": "colossal-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:colossal-rss",
+        "region_id": "colossal-rss-item-002",
+        "registry_source_id": "colossal-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:colossal-rss",
+        "region_id": "colossal-rss-item-003",
+        "registry_source_id": "colossal-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.thisiscolossal.com/2026/12/general-strike-2-matchbox-exhibition-joy-machine/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:colossal-rss",
+        "region_id": "colossal-rss-item-004",
+        "registry_source_id": "colossal-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.thisiscolossal.com/2026/12/the-anonymous-project-lee-shulman-martin-parr-amateur-photography/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:colossal-rss",
+        "region_id": "colossal-rss-item-005",
+        "registry_source_id": "colossal-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.thisiscolossal.com/2026/12/kristin-field-garden-pigments/",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Dated evidence is 3 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:colossal-rss",
+        "region_id": "colossal-rss-item-006",
+        "registry_source_id": "colossal-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.thisiscolossal.com/2026/12/joost-vandebrug-photography-emulsion-transfers-landscapes-memory/",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Dated evidence is 3 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:colossal-rss",
+        "region_id": "colossal-rss-item-007",
+        "registry_source_id": "colossal-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.thisiscolossal.com/2026/12/nicola-carved-wood-bird-sculptures/",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Dated evidence is 3 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:colossal-rss",
+        "region_id": "colossal-rss-item-008",
+        "registry_source_id": "colossal-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.thisiscolossal.com/2026/12/colossal-membership-2026-holiday-promo/",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Dated evidence is 4 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:creative-boom-rss",
+        "region_id": "creative-boom-rss-item-001",
+        "registry_source_id": "creative-boom-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.creativeboom.com/news/jessica-walsh-and-timothy-goodman-dated-went-viral-and-fell-out-now-theyve-launched-a-podcast/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:creative-boom-rss",
+        "region_id": "creative-boom-rss-item-002",
+        "registry_source_id": "creative-boom-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.creativeboom.com/inspiration/lola-dupre-makes-a-building-twist-like-a-ribbon-using-nothing-but-paper-and-scissors/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:creative-boom-rss",
+        "region_id": "creative-boom-rss-item-003",
+        "registry_source_id": "creative-boom-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.creativeboom.com/inspiration/soft-low-fi-and-dreamy-photographer-andrea-marti-on-directing-couples-like-a-film-set/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:creative-boom-rss",
+        "region_id": "creative-boom-rss-item-004",
+        "registry_source_id": "creative-boom-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.creativeboom.com/inspiration/praefueng-turns-her-dreams-daymares-and-brain-farts-into-comic-strip-illustrations/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:creative-boom-rss",
+        "region_id": "creative-boom-rss-item-005",
+        "registry_source_id": "creative-boom-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human/",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Dated evidence is 3 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:creative-boom-rss",
+        "region_id": "creative-boom-rss-item-006",
+        "registry_source_id": "creative-boom-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.creativeboom.com/inspiration/wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures/",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Dated evidence is 3 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:creative-boom-rss",
+        "region_id": "creative-boom-rss-item-007",
+        "registry_source_id": "creative-boom-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.creativeboom.com/inspiration/livia-falcaru-on-turning-heartbreak-august-sunsets-and-everyday-oddities-into-colourful-illustrations/",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Dated evidence is 3 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:creative-boom-rss",
+        "region_id": "creative-boom-rss-item-008",
+        "registry_source_id": "creative-boom-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.creativeboom.com/inspiration/ever-feel-like-objects-are-staring-back-at-you-well-janne-marie-dauers-paintings-bring-them-to-life/",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Dated evidence is 3 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "region_id": "dezeen-rss-item-001",
+        "registry_source_id": "dezeen-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "region_id": "dezeen-rss-item-002",
+        "registry_source_id": "dezeen-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 2,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "region_id": "dezeen-rss-item-003",
+        "registry_source_id": "dezeen-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.dezeen.com/2026/12/04/objects-of-common-interest-miami-design-district-sculptures/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "region_id": "dezeen-rss-item-004",
+        "registry_source_id": "dezeen-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.dezeen.com/2026/12/04/iris-van-herpen-perrier-jouet-design-miami/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 5,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "region_id": "dezeen-rss-item-005",
+        "registry_source_id": "dezeen-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 5,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "region_id": "dezeen-rss-item-006",
+        "registry_source_id": "dezeen-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "region_id": "dezeen-rss-item-007",
+        "registry_source_id": "dezeen-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.dezeen.com/2026/12/04/ola-znad-interview-yasmeen-lari-20x20/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "region_id": "dezeen-rss-item-008",
+        "registry_source_id": "dezeen-rss",
+        "signal_stage": "distribution",
+        "source_url": "https://www.dezeen.com/2026/12/04/pantone-aqua-splash-london-museum-kanal-brussels-dezeen-weekly/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 4,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "disney-plus",
+        "region_id": "disney-plus-f01-r01",
+        "registry_source_id": "disney-plus",
+        "signal_stage": "distribution",
+        "source_url": "https://www.disneyplus.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 3,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "disney-plus",
+        "region_id": "disney-plus-f01-r02",
+        "registry_source_id": "disney-plus",
+        "signal_stage": "distribution",
+        "source_url": "https://www.disneyplus.com/commerce/billing?pref=espn_unlimited_bundle",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "disney-plus",
+        "region_id": "disney-plus-f01-r03",
+        "registry_source_id": "disney-plus",
+        "signal_stage": "distribution",
+        "source_url": "https://www.disneyplus.com/",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "ebay-web",
+        "region_id": "ebay-web-f01-r01",
+        "registry_source_id": "ebay-web",
+        "signal_stage": "distribution",
+        "source_url": "https://www.ebay.com/e/sales-events/us-trading-rw44-paypal-deals?_trkparams=5373%3A0%7C5374%3AFeatured",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 1,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "ebay-web",
+        "region_id": "ebay-web-f01-r02",
+        "registry_source_id": "ebay-web",
+        "signal_stage": "distribution",
+        "source_url": "https://www.ebay.com/e/daily-deals/26-rw40-spark-ehi-sfc?_trkparams=5373%3A0%7C5374%3AFeatured",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "ebay-web",
+        "region_id": "ebay-web-f01-r03",
+        "registry_source_id": "ebay-web",
+        "signal_stage": "distribution",
+        "source_url": "https://www.ebay.com/e/_electronics/26-apple-up-to-60-off?_trkparams=5373%3A0%7C5374%3AFeatured",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "epic-games-store",
+        "region_id": "epic-games-store-f02-r01",
+        "registry_source_id": "epic-games-store",
+        "signal_stage": "distribution",
+        "source_url": "https://store.epicgames.com/blog/nikki-30-everything-we-know",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "epic-games-store",
+        "region_id": "epic-games-store-f02-r02",
+        "registry_source_id": "epic-games-store",
+        "signal_stage": "distribution",
+        "source_url": "https://store.epicgames.com/blog/warframe-tau-release-date-interview",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "glossier",
+        "region_id": "glossier-f02-r01",
+        "registry_source_id": "glossier",
+        "signal_stage": "distribution",
+        "source_url": "https://www.glossier.com/pages/holiday-gift-guide",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "glossier",
+        "region_id": "glossier-f02-r02",
+        "registry_source_id": "glossier",
+        "signal_stage": "distribution",
+        "source_url": "https://www.glossier.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "glossier",
+        "region_id": "glossier-f02-r03",
+        "registry_source_id": "glossier",
+        "signal_stage": "distribution",
+        "source_url": "https://www.glossier.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "ikea",
+        "region_id": "ikea-f01-r01",
+        "registry_source_id": "ikea",
+        "signal_stage": "distribution",
+        "source_url": "https://www.ikea.com/us/en/new/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "ikea",
+        "region_id": "ikea-f01-r02",
+        "registry_source_id": "ikea",
+        "signal_stage": "distribution",
+        "source_url": "https://www.ikea.com/us/en/cat/winter-holidays-wt001/",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "ikea",
+        "region_id": "ikea-f01-r03",
+        "registry_source_id": "ikea",
+        "signal_stage": "distribution",
+        "source_url": "https://www.ikea.com/us/en/new/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "publisher:itunes-new-music",
+        "region_id": "itunes-new-music-item-001",
+        "registry_source_id": "itunes-new-music",
+        "signal_stage": "distribution",
+        "source_url": "https://music.apple.com/us/album/new-music-single/1528817760?uo=4",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Dated evidence is 2251 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:itunes-new-music",
+        "region_id": "itunes-new-music-item-002",
+        "registry_source_id": "itunes-new-music",
+        "signal_stage": "distribution",
+        "source_url": "https://music.apple.com/us/album/new-music/1206583441?uo=4",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Dated evidence is 3564 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:itunes-new-music",
+        "region_id": "itunes-new-music-item-003",
+        "registry_source_id": "itunes-new-music",
+        "signal_stage": "distribution",
+        "source_url": "https://music.apple.com/us/album/recomposed-by-max-richter-vivaldi-the-four-seasons/1440744386?uo=4",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 3,
+        "reasons": [
+          "Dated evidence is 4721 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:itunes-new-music",
+        "region_id": "itunes-new-music-item-004",
+        "registry_source_id": "itunes-new-music",
+        "signal_stage": "distribution",
+        "source_url": "https://music.apple.com/us/album/from-sleep/1440771769?uo=4",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Dated evidence is 4110 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:itunes-new-music",
+        "region_id": "itunes-new-music-item-005",
+        "registry_source_id": "itunes-new-music",
+        "signal_stage": "distribution",
+        "source_url": "https://music.apple.com/us/album/in-a-time-lapse/1440772612?uo=4",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Dated evidence is 5086 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:itunes-new-music",
+        "region_id": "itunes-new-music-item-006",
+        "registry_source_id": "itunes-new-music",
+        "signal_stage": "distribution",
+        "source_url": "https://music.apple.com/us/album/divenire/1452504769?uo=4",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Dated evidence is 7278 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:itunes-new-music",
+        "region_id": "itunes-new-music-item-007",
+        "registry_source_id": "itunes-new-music",
+        "signal_stage": "distribution",
+        "source_url": "https://music.apple.com/us/album/una-mattina/1440762051?uo=4",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Dated evidence is 8374 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "publisher:itunes-new-music",
+        "region_id": "itunes-new-music-item-008",
+        "registry_source_id": "itunes-new-music",
+        "signal_stage": "distribution",
+        "source_url": "https://music.apple.com/us/album/orph%C3%A9e/1440775286?uo=4",
+        "temporal_status": "context_only_stale",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Dated evidence is 3732 days old; the allowed current window is 2 days."
+        ]
+      },
+      {
+        "source_id": "london-design-festival",
+        "region_id": "london-design-festival-f02-r01",
+        "registry_source_id": "london-design-festival",
+        "signal_stage": "distribution",
+        "source_url": "https://londondesignfestival.com/programme?tab=map",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "london-design-festival",
+        "region_id": "london-design-festival-f02-r02",
+        "registry_source_id": "london-design-festival",
+        "signal_stage": "distribution",
+        "source_url": "https://londondesignfestival.com/stories/a-first-look-at-ldf26",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "london-design-festival",
+        "region_id": "london-design-festival-f02-r03",
+        "registry_source_id": "london-design-festival",
+        "signal_stage": "distribution",
+        "source_url": "https://londondesignfestival.com/gdf-london",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 2,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "marriott",
+        "region_id": "marriott-f02-r01",
+        "registry_source_id": "marriott",
+        "signal_stage": "distribution",
+        "source_url": "https://news.marriott.com/news/2026/12/02/marriott-international-signs-strategic-agreement-with-samhi-hotels-limited-to-debut-outdoor-collection-by-marriott-bonvoy-in-asia-pacific-region",
+        "temporal_status": "baseline_only_stale",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Benchmark creative is 3 days old and can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "marriott",
+        "region_id": "marriott-f02-r02",
+        "registry_source_id": "marriott",
+        "signal_stage": "distribution",
+        "source_url": "https://news.marriott.com/stories/2026/11/one-coconut-three-champions-meet-marriotts-2026-masters-of-the-craft",
+        "temporal_status": "baseline_only_stale",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Benchmark creative is 11 days old and can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "marriott",
+        "region_id": "marriott-f02-r03",
+        "registry_source_id": "marriott",
+        "signal_stage": "distribution",
+        "source_url": "https://news.marriott.com/",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "max",
+        "region_id": "max-f02-r01",
+        "registry_source_id": "max",
+        "signal_stage": "distribution",
+        "source_url": "https://press.wbd.com/us/brands/hbo-max",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 2,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "max",
+        "region_id": "max-f02-r02",
+        "registry_source_id": "max",
+        "signal_stage": "distribution",
+        "source_url": "https://press.wbd.com/us/brands/hbo-max",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "max",
+        "region_id": "max-f02-r03",
+        "registry_source_id": "max",
+        "signal_stage": "distribution",
+        "source_url": "https://press.wbd.com/us/brands/hbo-max",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "microsoft-surface",
+        "region_id": "microsoft-surface-f01-r01",
+        "registry_source_id": "microsoft-surface",
+        "signal_stage": "distribution",
+        "source_url": "https://www.microsoft.com/en-us/surface",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "microsoft-surface",
+        "region_id": "microsoft-surface-f01-r02",
+        "registry_source_id": "microsoft-surface",
+        "signal_stage": "distribution",
+        "source_url": "https://www.microsoft.com/en-us/surface",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 3,
+        "reasons": [
+          "Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only."
+        ]
+      },
+      {
+        "source_id": "microsoft-surface",
+        "region_id": "microsoft-surface-f01-r03",
+        "registry_source_id": "microsoft-surface",
+        "signal_stage": "distribution",
+        "source_url": "https://www.microsoft.com/en-us/surface",
+        "temporal_status": "baseline_only_unchanged",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Only a minor image change was observed; no new creative is established."
+        ]
+      },
+      {
+        "source_id": "nike",
+        "region_id": "nike-f01-r01",
+        "registry_source_id": "nike",
+        "signal_stage": "distribution",
+        "source_url": "https://www.nike.com/w/gifts-shoes-3b0ufzy7ok",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "nike",
+        "region_id": "nike-f01-r02",
+        "registry_source_id": "nike",
+        "signal_stage": "distribution",
+        "source_url": "https://www.nike.com/w/gifts-clothing-3b0ufz6ymx6",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "nike",
+        "region_id": "nike-f01-r03",
+        "registry_source_id": "nike",
+        "signal_stage": "distribution",
+        "source_url": "https://www.nike.com/w/gifts-accessories-equipment-3b0ufzawwpw",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "nintendo",
+        "region_id": "nintendo-f01-r01",
+        "registry_source_id": "nintendo",
+        "signal_stage": "distribution",
+        "source_url": "https://www.nintendo.com/us/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "nintendo",
+        "region_id": "nintendo-f01-r02",
+        "registry_source_id": "nintendo",
+        "signal_stage": "distribution",
+        "source_url": "https://www.nintendo.com/us/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 3,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "nintendo",
+        "region_id": "nintendo-f01-r03",
+        "registry_source_id": "nintendo",
+        "signal_stage": "distribution",
+        "source_url": "https://www.nintendo.com/us/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 3,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "rivian",
+        "region_id": "rivian-f01-r01",
+        "registry_source_id": "rivian",
+        "signal_stage": "distribution",
+        "source_url": "https://rivian.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 5,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "rivian",
+        "region_id": "rivian-f01-r02",
+        "registry_source_id": "rivian",
+        "signal_stage": "distribution",
+        "source_url": "https://rivian.com/experience/charging",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "rivian",
+        "region_id": "rivian-f01-r03",
+        "registry_source_id": "rivian",
+        "signal_stage": "distribution",
+        "source_url": "https://rivian.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "samsung",
+        "region_id": "samsung-f01-r01",
+        "registry_source_id": "samsung",
+        "signal_stage": "distribution",
+        "source_url": "https://www.samsung.com/us/offer/cyber-week/",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "samsung",
+        "region_id": "samsung-f01-r02",
+        "registry_source_id": "samsung",
+        "signal_stage": "distribution",
+        "source_url": "https://www.samsung.com/us/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "samsung",
+        "region_id": "samsung-f01-r03",
+        "registry_source_id": "samsung",
+        "signal_stage": "distribution",
+        "source_url": "https://www.samsung.com/us/",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "spotify",
+        "region_id": "spotify-f01-r01",
+        "registry_source_id": "spotify",
+        "signal_stage": "distribution",
+        "source_url": "https://open.spotify.com/",
+        "temporal_status": "eligible_changed_today",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence."
+        ]
+      },
+      {
+        "source_id": "starbucks",
+        "region_id": "starbucks-f01-r01",
+        "registry_source_id": "starbucks",
+        "signal_stage": "distribution",
+        "source_url": "https://www.starbucks.com/menu/product/41029/iced",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 3,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "starbucks",
+        "region_id": "starbucks-f01-r02",
+        "registry_source_id": "starbucks",
+        "signal_stage": "distribution",
+        "source_url": "https://www.starbucks.com/menu/product/41047/hot",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 4,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "starbucks",
+        "region_id": "starbucks-f01-r03",
+        "registry_source_id": "starbucks",
+        "signal_stage": "distribution",
+        "source_url": "https://www.starbucks.com/menu/product/40987/hot",
+        "temporal_status": "calibration_only_undated",
+        "baseline_eligible": true,
+        "current_eligible": false,
+        "kept_swatches": 2,
+        "reasons": [
+          "Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists."
+        ]
+      },
+      {
+        "source_id": "xbox",
+        "region_id": "xbox-f02-r01",
+        "registry_source_id": "xbox",
+        "signal_stage": "distribution",
+        "source_url": "https://news.xbox.com/en-us/2026/12/04/designed-for-xbox-holiday-gift-guide-2026/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 4,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "xbox",
+        "region_id": "xbox-f02-r02",
+        "registry_source_id": "xbox",
+        "signal_stage": "distribution",
+        "source_url": "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      },
+      {
+        "source_id": "xbox",
+        "region_id": "xbox-f02-r03",
+        "registry_source_id": "xbox",
+        "signal_stage": "distribution",
+        "source_url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
+        "temporal_status": "eligible_current",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 7,
+        "reasons": [
+          "Evidence date is within the 2-day current window."
+        ]
+      }
+    ]
+  },
+  "attention": {
+    "attempted_sources": 6,
+    "captured_sources": 3,
+    "admitted_sources": 1,
+    "current_sources": 1,
+    "undated_sources": [
+      "apple-music-charts",
+      "arena-explore",
+      "steam-top-sellers"
+    ],
+    "stale_sources": [],
+    "collection_failures": [
+      {
+        "source_id": "artic-open-access",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "kickstarter-design",
+        "status": "no_eligible_region"
+      },
+      {
+        "source_id": "product-hunt-trending",
+        "status": "no_eligible_region"
+      }
+    ],
+    "admission": [
+      {
+        "source_id": "apple-music-charts",
+        "region_id": "apple-music-charts-f01-r01",
+        "registry_source_id": "apple-music-charts",
+        "signal_stage": "attention",
+        "source_url": "https://music.apple.com/us/new/top-charts",
+        "temporal_status": "eligible_observed_attention",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 6,
+        "reasons": [
+          "Ranked chart appearance was recorded with item links and ranks at capture time. This is not a release date or proof of increasing attention."
+        ]
+      },
+      {
+        "source_id": "apple-music-charts",
+        "region_id": "apple-music-charts-f01-r02",
+        "registry_source_id": "apple-music-charts",
+        "signal_stage": "attention",
+        "source_url": "https://music.apple.com/us/new/top-charts",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 6,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "apple-music-charts",
+        "region_id": "apple-music-charts-f01-r03",
+        "registry_source_id": "apple-music-charts",
+        "signal_stage": "attention",
+        "source_url": "https://music.apple.com/us/new/top-charts",
+        "temporal_status": "eligible_observed_attention",
+        "baseline_eligible": true,
+        "current_eligible": true,
+        "kept_swatches": 4,
+        "reasons": [
+          "Ranked chart appearance was recorded with item links and ranks at capture time. This is not a release date or proof of increasing attention."
+        ]
+      },
+      {
+        "source_id": "arena-explore",
+        "region_id": "arena-explore-f01-r01",
+        "registry_source_id": "arena-explore",
+        "signal_stage": "attention",
+        "source_url": "https://www.are.na/block/16982849",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "arena-explore",
+        "region_id": "arena-explore-f01-r02",
+        "registry_source_id": "arena-explore",
+        "signal_stage": "attention",
+        "source_url": "https://www.are.na/explore",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 7,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "arena-explore",
+        "region_id": "arena-explore-f01-r03",
+        "registry_source_id": "arena-explore",
+        "signal_stage": "attention",
+        "source_url": "https://www.are.na/block/51946755",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 5,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      },
+      {
+        "source_id": "steam-top-sellers",
+        "region_id": "steam-top-sellers-f01-r01",
+        "registry_source_id": "steam-top-sellers",
+        "signal_stage": "attention",
+        "source_url": "https://store.steampowered.com/charts/topselling/US",
+        "temporal_status": "context_only_undated",
+        "baseline_eligible": false,
+        "current_eligible": false,
+        "kept_swatches": 2,
+        "reasons": [
+          "Discovery, creation, or art evidence needs a dated cultural event."
+        ]
+      }
+    ]
+  }
+}
