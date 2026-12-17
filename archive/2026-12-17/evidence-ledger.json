@@ -1,0 +1,796 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-17",
+  "regions": {
+    "79d9e8ce71ab38fc0df2fc6f98bba9ab0385e837353f3307b8deb023a3fe8f45": {
+      "fingerprint": "a90075e5c932dff16ab1be0022803c78e81dedc04c9a13e754bea69e2e0d470d",
+      "perceptual_hash": "f00fc06e00d1f4307864cacb6586cb2d965b2cba180632f9700002cf849c",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:08.550846+00:00",
+      "source_id": "adobe",
+      "item_id": "https://blog.adobe.com/"
+    },
+    "bb5454593e95161fb2be35cd6f0c5a4a0bf34e869d61c62ba4c50ba45744887b": {
+      "fingerprint": "f99a448cfcc5ed7a62ac54f24fad831b9d8700ba1d2cda949631b78a63b2c274",
+      "perceptual_hash": "90005800ad8338178e0d3f46d51cea699c52b86770ee6c001c7721080422",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-10-03",
+      "captured_at": "2026-12-17T13:33:54.563853+00:00",
+      "source_id": "airbnb",
+      "item_id": "https://news.airbnb.com/"
+    },
+    "c33a6ade052f82cd40ddcdd13e688117b12106686c54918a8b3c96c3a53bf35a": {
+      "fingerprint": "ad03e3c7f5dbad18a5da63ae1291656367bb9e33b010b876722ed0649ef3d59f",
+      "perceptual_hash": "64c38163a0c7e58f4b184238847908fc21a642ce87236ff31ff03fe07700",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:55.342104+00:00",
+      "source_id": "airbnb",
+      "item_id": "https://news.airbnb.com/the-most-wishlisted-homes-for-a-winter-escape"
+    },
+    "4513f301d62ae22d755cb4b34d12e06ff7cbda36db7c15afc1f5feb4684af37b": {
+      "fingerprint": "b6d1913416f5f197b8de6c5190432770d57232b744d2237e05f9ac836c46b3fa",
+      "perceptual_hash": "70c0cf149d395a747ca09b124d9b982376011cd69a9db3276ccd99403114",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:56.694263+00:00",
+      "source_id": "airbnb",
+      "item_id": "https://news.airbnb.com/"
+    },
+    "a53eab46cbbbbf8f61ff60c26171e2b5b13fe46fd3e08654e9cbca103eab95a5": {
+      "fingerprint": "e0bfd3196ac84928f6344b4c4a9201ff452a75301f57fa67c5ef4889152583db",
+      "perceptual_hash": "030006000c0058063013e026c00d800f00b6006c001802300b6027c04f80",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:05.570876+00:00",
+      "source_id": "apple",
+      "item_id": "https://www.apple.com/"
+    },
+    "ce63eadef634dbff9201221af48bc2ba817a31a4999c4af68e9c9897434a43f0": {
+      "fingerprint": "898c0543ab857b75205e7bbbeb00ca65af1a85de6a248ab4bbf33039081e6447",
+      "perceptual_hash": "9f013e027c04e809f00c6008c04d809f003e016c011801b00b6027c05680",
+      "first_seen": "2026-10-03",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.516983+00:00",
+      "source_id": "apple",
+      "item_id": "https://www.apple.com/"
+    },
+    "0b9efb09011a19f99ef79a88883fc1598a0ea72ee41ae5c4fb286cdad31138e3": {
+      "fingerprint": "318940f342113e19c75dfa1b6e2267d9425e1036124ce6b3a59c14b98dd3b944",
+      "perceptual_hash": "0000000000000000000000000000100c8022c049a0c60237009605280120",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:07.022400+00:00",
+      "source_id": "apple",
+      "item_id": "https://www.apple.com/us/shop/goto/store"
+    },
+    "e7211a568356df6a3297f484babd80007fd0103ebbc9608cf323b2196e909b89": {
+      "fingerprint": "9f7d18fa9c0c373550a5eeca5447dd01764d92e67f04a7db8b0ba25fc1426903",
+      "perceptual_hash": "3922c47888f119e27346e609ec1b1936366cf8c9e113cc80899913320000",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:57.731291+00:00",
+      "source_id": "apple-music-charts",
+      "item_id": "https://music.apple.com/us/new/top-charts"
+    },
+    "48d79cb4859e35813e73f8e401c6f00c5eebb6fb0211715746d9ba756944a2f3": {
+      "fingerprint": "37514f7d252de8558474a175c3927621fc1d58beede3a18fb5fb9ad43a92a51d",
+      "perceptual_hash": "47181c75304a28d4d1ada35b45b29b6726d96d36da69b58e4936a6918040",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:58.153585+00:00",
+      "source_id": "apple-music-charts",
+      "item_id": "https://music.apple.com/us/new/top-charts"
+    },
+    "a25d58de392fe6966ca38b9ec570d2403ad627ca0fae2c0958f13683f583fcd8": {
+      "fingerprint": "181801bc3904a2d2943fc1b3f355bec5fcec7f34f1627279fabfaa1a6ec8f142",
+      "perceptual_hash": "00000ef01cc01941b0826104ca099413a827104e289dd6432ee6444c2222",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:18.830191+00:00",
+      "source_id": "benjamin-moore",
+      "item_id": "https://www.benjaminmoore.com/en-us/paint-colors"
+    },
+    "9e12bae1d653dd8fc01967a433410661dff24bfcd6d72b6bba83a0c6a7abba94": {
+      "fingerprint": "c1183576d3ac39d356de4d9936bc8d77398a1eb71edbcec52453d4a30bddf77d",
+      "perceptual_hash": "00000a6094e0140333ae67584ea19c6330c6716c61d8933306a64e188108",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:19.792573+00:00",
+      "source_id": "benjamin-moore",
+      "item_id": "https://www.benjaminmoore.com/en-us/paint-colors"
+    },
+    "c9e8d76fcd250b25883db618175498991156d8c9415cfcbdcd6e4e5edb45917a": {
+      "fingerprint": "51f97e144ea9f940b1637f6a0849a11666d3965601c1aee85fe57e870758037b",
+      "perceptual_hash": "0e9c1d383e726ce4f9c9d393a7274e4e949f2936426ea4dd49da13b464c9",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:20.531912+00:00",
+      "source_id": "benjamin-moore",
+      "item_id": "https://www.benjaminmoore.com/en-us/paint-colors"
+    },
+    "b3118471376d24319acd966fcc44122ee9c40e8d033b83ec88a27d7b6b2f0dc6": {
+      "fingerprint": "bd9160e3c6241a7cd80137dd3ad18d8e8c0336cafc59a0e468cbbc95d0bfe594",
+      "perceptual_hash": "12471b3336c1918080e0001b1b14b656b878bc94ec0000be069d0d384000",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:56.604839+00:00",
+      "source_id": "chase",
+      "item_id": "https://secure.chase.com/web/oao/application/card?cellCode=6MP6&cfgCode=PREAPPROVEDCONCC_REACT&flowVersion=REACT&jp_aid_a=T_88267&jp_aid_p=chasehome_3%2Ftrip1"
+    },
+    "88a7ee0ca5b4e57a536313ae189deb0bc00dc3606d2aed5c11f355c168206959": {
+      "fingerprint": "569920b12082d2008890c402981e096bd9394921547723242d67a39b780b2925",
+      "perceptual_hash": "1007037328e759c01860000b6e119c1996555ccdb4a860be069d0d384000",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:57.697059+00:00",
+      "source_id": "chase",
+      "item_id": "https://www.chase.com/personal/offers/family-banking-account-offer?jp_aid_a=T_105305&jp_aid_p=chasehome_3%2Ftrip2"
+    },
+    "4770594f1a9ab13f204e1ba34de3e2a8354d53c6105e87f107c3a45151ac9d68": {
+      "fingerprint": "c0735820b708f1715bde816ba5c3bbade5969b071ebf493de683ecfed8a4d689",
+      "perceptual_hash": "700710b388c792c0c460001bba07600930587092340060b6069d0d384000",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:58.361212+00:00",
+      "source_id": "chase",
+      "item_id": "https://www.chase.com/personal/mortgage/closing-guarantee?SourceCode=CPCG01&jp_aid_a=T_96471&jp_aid_p=chasehome_3%2Ftrip3"
+    },
+    "c5e092fc923b980d2b4c7149a251f807f9f345faabeb7a26416a174daf9b5912": {
+      "fingerprint": "b11447310046bdc482c4b3124b41af8a67a7c3cb34493c35aae3a96437e33738",
+      "perceptual_hash": "00000100d8024d348a6c002bf35ffbbfb17f6afd95fb52a6e74daf2b14d8",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:41.841432+00:00",
+      "source_id": "coca-cola",
+      "item_id": "https://www.coca-cola.com/us/en/offerings/holiday-caravan"
+    },
+    "52ff9252ff189d08437efac79341af1ffe9f463b5d52cf09f152bdeeb4891130": {
+      "fingerprint": "0fd359ca3b8825cdc42a34be834767d9670e4a64001a9b03ada177932705b17d",
+      "perceptual_hash": "7feffedbfd8ff647ed3b92b527790cf9d3a6c74d93fa8f771ffe3fdc3ff9",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:43.035474+00:00",
+      "source_id": "coca-cola",
+      "item_id": "https://www.coca-cola.com/us/en/offerings/holiday"
+    },
+    "f1c2d9651428d07aabeac7972504c34f94dee1ddcb6512e500c04233af21144a": {
+      "fingerprint": "09b3529ec925b8016afc188666443c810f5b1254eb9b9b370476fb9a7ebb86de",
+      "perceptual_hash": "83ff29e815dc23a86750cfa116425d9f2d3c4e60fe07b00f30470035409c",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.963682+00:00",
+      "source_id": "publisher:colossal-rss",
+      "item_id": "https://www.thisiscolossal.com/2026/12/nan-goldin-photo-billboards/"
+    },
+    "67fca523f1a97721e86169088d6d177b75334556be7226b334b42fe8dd6ebb3c": {
+      "fingerprint": "4686ca2455fa13bdea83fa13d07c6300d6bac38166f55d983fc6bd85e0699d2b",
+      "perceptual_hash": "8d323264ecadd961b618ec31986138c0d1894b93960d223e04ce29bc41c2",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.971735+00:00",
+      "source_id": "publisher:colossal-rss",
+      "item_id": "https://www.thisiscolossal.com/2026/12/euro-redesign-birds-rivers-nature-atelier-goppel-toperngpong/"
+    },
+    "e0ce45541796cbd84ce12dac0b3bf01628e0d552c5f399c17fc02f6d88c76fc1": {
+      "fingerprint": "6fbc4974a0fbbfaa6cdcca43e4b8557c90d5c91b7966a91ba5c5ddd2952602c5",
+      "perceptual_hash": "9fb7bee7b7c4df8c7b34e649f8e37956edaf6cbad3f9e1a3b6456b6d6e66",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.975289+00:00",
+      "source_id": "publisher:colossal-rss",
+      "item_id": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/"
+    },
+    "839fdec7dd55713a1dd294c57616fad01cc79861379a07e0bd30819a5ce51bd0": {
+      "fingerprint": "9e5fe0a85dbf7438830617d077a64be644103d39a476eaff8ac6d6b2c6c57895",
+      "perceptual_hash": "d59b2f26cb6c6e2b9cdbcbab53d9536eb0adc953363c3c72679cd674e3b6",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.981928+00:00",
+      "source_id": "publisher:colossal-rss",
+      "item_id": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/"
+    },
+    "492fcc3f6e560885342adad554e2443d817f65f7cc4283c6133533ee218091be": {
+      "fingerprint": "4a52bc6fa332d07678fd08952cf6442f4e3fe4e08cf5d7d4e042f5396d9ee66b",
+      "perceptual_hash": "593bc66b1dc5330c23384730d881dc43b50cd493c84f6e0ef218a73c8731",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.985470+00:00",
+      "source_id": "publisher:colossal-rss",
+      "item_id": "https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology/"
+    },
+    "054cfe21880704f21769fb819c4e068d5b1d78dfb491af9c8a21b5659120d616": {
+      "fingerprint": "8467500511644ae4dac74a49017290ecb7af7cc6b5e6b6a029af5589f4cb1e61",
+      "perceptual_hash": "00000003004011725d65e4c3cd931b24b65a0cde5831704a6016802c10f8",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.953389+00:00",
+      "source_id": "publisher:creative-boom-rss",
+      "item_id": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list/"
+    },
+    "c51ca87bf81dc10063812dd54f260f489c8b9891a8a6bdbd49e9ea91ec116228": {
+      "fingerprint": "decc9b4ce4a837c120f5eb2a742d22534e57fed69eb4bcd748011d530c2bc4d1",
+      "perceptual_hash": "37e066c2b786651da457649b84270c4f3936cb599b330e588cb3a4669ce9",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.954068+00:00",
+      "source_id": "publisher:creative-boom-rss",
+      "item_id": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language/"
+    },
+    "623ffede9b6660e1d253858d231f9ef20305c8e199deba25b63dd87363e5ffcd": {
+      "fingerprint": "0791f6725ed8cac1e6680ffcaa38c9b7948f7ee47c36f6026404d8dc6cca3f49",
+      "perceptual_hash": "38baaee55568cc5555a8ee52f0a5c14382edc5df2bfb17e7af974f6b8e25",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.955605+00:00",
+      "source_id": "publisher:creative-boom-rss",
+      "item_id": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/"
+    },
+    "c47f4a91dfd544394e0c55f87300e6b67bd5b007de9f659eaa94ed09af4306df": {
+      "fingerprint": "6d5e918df3655884ed52e5d59ab37fd7ea1ad1f89353affaaf8c62b9c9a82e3c",
+      "perceptual_hash": "af23fe4ee516dc222d66c90d1a5df136d34fa247cded02c8de99b4a87f13",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.956279+00:00",
+      "source_id": "publisher:creative-boom-rss",
+      "item_id": "https://www.creativeboom.com/news/founding-partners-launch/"
+    },
+    "4391676972e4223835594bdfa3a642696d3c5db5353ccd5653beb20bb582cb12": {
+      "fingerprint": "e15e8f5ff12e9324349c29ab55220ebea316992ffc76264939ef1f6c8e9b8218",
+      "perceptual_hash": "c303be027a444338e1718ad3d1a72b6e96dc2cb8dd7936c56f62d33b6676",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.958362+00:00",
+      "source_id": "publisher:creative-boom-rss",
+      "item_id": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/"
+    },
+    "33901e1519509e3cce3ac324b5183ea95f4813142e4cf2ad5ba978fef88c47b6": {
+      "fingerprint": "fed2f856e2b98e60a5f0e50797a50e2b910e63cbb105d13cfbca6786670a3cef",
+      "perceptual_hash": "92664ac664ad8bb216e5b15b4d90b7650b5254b4a9a493516cb1dba78319",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.958595+00:00",
+      "source_id": "publisher:creative-boom-rss",
+      "item_id": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/"
+    },
+    "5aa9b234ab045770bdd444dce1775a360981e9f097c4d95d5da6f447cc4a6a40": {
+      "fingerprint": "f3cf8590927e618156bce0e534e82dbcf88eb070a2aa41c3c5c5b84c16030b1b",
+      "perceptual_hash": "4130407b0480b2c0639a9c34b0d93b6927925ff133f8f7f4fe3b30e2e1f1",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.958862+00:00",
+      "source_id": "publisher:creative-boom-rss",
+      "item_id": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/"
+    },
+    "8df0189c1f24bea920e1e78c8c0382fb0a4f2cc25ca778323735ea5210f5cbbe": {
+      "fingerprint": "5819dd64f9e17230b64faa9b4b6e54510e9bc6a6cfbd7d02350362c4908c451a",
+      "perceptual_hash": "db2bda929d405ad5b73e4e31b06e84f939de48b7206291c05ed93b2246c5",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:06.962610+00:00",
+      "source_id": "publisher:creative-boom-rss",
+      "item_id": "https://www.creativeboom.com/inspiration/not-taking-everything-quite-so-seriously-inside-sqwasheds-bold-comic-book-collages/"
+    },
+    "0f6ecf9b45896bf65151ba780f9acfc0b9744abb4a629fcc4452f3ec9f8ed702": {
+      "fingerprint": "2f8fbda1d96a0309a7e51622785caa6416721fdf80d7d71eaef4a58c53dfebbb",
+      "perceptual_hash": "b8a5705ae055c1aec26fc28d8d03bb1676afedd89933aec355d2ebb38777",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.388602+00:00",
+      "source_id": "publisher:dezeen-rss",
+      "item_id": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/"
+    },
+    "a5f38fab80ab2ec87aebe15d29157692fe0c9de51b03cee0b52d96ed1df30e8e": {
+      "fingerprint": "f415fd89be152f1e358aa4462cd29b3cd4d5a111b4f559158438e9f58f667720",
+      "perceptual_hash": "e1c0785d72e3878726266c8cd9d833b3a566cac99d932b16583e1e311da0",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.389153+00:00",
+      "source_id": "publisher:dezeen-rss",
+      "item_id": "https://www.dezeen.com/2026/12/17/harry-nuriev-transformism-christmas-tree/"
+    },
+    "c31424bfff7d18dc0b2566c3736aa3c87b82adf157347fdb947834b35232928d": {
+      "fingerprint": "9942c491dfb1d5a2682c2b7efd20cf2696ef7218037e2a18878a97d5ae1de55d",
+      "perceptual_hash": "ac8126028ec52e82cd04fa299a41b287394e39099a5354984900e220c440",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.389452+00:00",
+      "source_id": "publisher:dezeen-rss",
+      "item_id": "https://www.dezeen.com/2026/12/17/aric-chen-steps-down-zaha-hadid-foundation/"
+    },
+    "f342c8bbd56b088c5305064cd8ed0637c375b8e8ee7c25e065f490dc7efe20a1": {
+      "fingerprint": "36bbbc0dbdc1daa77df0bb253725553e05b01116e120c1ad5c825750ec950f45",
+      "perceptual_hash": "f737ae6f7316d43d9b59b4b29ce1b9c7299b530ce1bc4756be6b59a206a3",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.389649+00:00",
+      "source_id": "publisher:dezeen-rss",
+      "item_id": "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/"
+    },
+    "874aa2c6f2cbe69ae5e37e0389f6ea4a7eaef9f73628861e344efe75b6237b60": {
+      "fingerprint": "bfda5a21b13ae665e53e6a3f8d78166d2782c5f12e7637e1ff2afe5570fa1021",
+      "perceptual_hash": "2200138021a107310d6218c47188f70ce609cc13092612e43a8c00380254",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.389940+00:00",
+      "source_id": "publisher:dezeen-rss",
+      "item_id": "https://www.dezeen.com/2026/12/17/best-designs-2026-review/"
+    },
+    "e4559d6a5cb480832f9c5ea33999b37a1e1490b9c90441e1b9fb4a837e601607": {
+      "fingerprint": "aeec565725471e95dd097317361df90dc609f5a69f4ae62f302273ca50b059cb",
+      "perceptual_hash": "7994f3c2fba19133655599af834d8cbb117632fc45da0b1715e8efe05d00",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.390345+00:00",
+      "source_id": "publisher:dezeen-rss",
+      "item_id": "https://www.dezeen.com/2026/12/17/downloadable-timber-sauna-tekla/"
+    },
+    "a28182faeeac8cfced48cc99d369c02278f3313faa1cd6e6930c278eaaab656a": {
+      "fingerprint": "f3bf0b00f5296c7bbf312c8a7b943ee689883637000a45089339f9ff716ead6e",
+      "perceptual_hash": "f5435f123877803d8179e2d8e5b1c96792dd25e84fd0b061c7333b092100",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.390680+00:00",
+      "source_id": "publisher:dezeen-rss",
+      "item_id": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting/"
+    },
+    "7a99fb38e5631d3ba48f6a74e72313f804a4442428bfba868aa8a2d0a9ad624b": {
+      "fingerprint": "85953c204a87400f4476a6ed6e0cc8c957eeb2e63eaf95ca2d67377b03d0bcf5",
+      "perceptual_hash": "c9868b0d12372cee59c8f32c72f7208a7894330f2646ce926e0833c46180",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:04.390910+00:00",
+      "source_id": "publisher:dezeen-rss",
+      "item_id": "https://www.dezeen.com/2026/12/16/kpf-civilian-bard-dormitories-new-york/"
+    },
+    "b93e73fe59d9718b083ff6478d6221e3b70873b68a94d0fe12b27c93a62e8cfd": {
+      "fingerprint": "82863d09108e804636bd374f7b11dfd57de69259bc27e1bee7b600d755f04e90",
+      "perceptual_hash": "7973f2e38acb499353b1a01992b3266264e4ca1c337106f1204920d00042",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:21.968392+00:00",
+      "source_id": "disney-plus",
+      "item_id": "https://www.disneyplus.com/"
+    },
+    "4de1ce184051088aa591e935524afef1725d2f247da23246d36de164f285b556": {
+      "fingerprint": "68484701b64cdc4c8686e083ead793c47d9feaaf5c13ab155e15359eaa71dd3a",
+      "perceptual_hash": "bfd8ff327e64dcccdd9bfa77e4c68f1d7fca5f1e78dcf8f361e341c6848a",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:24.122232+00:00",
+      "source_id": "disney-plus",
+      "item_id": "https://www.disneyplus.com/commerce/billing?hitsFlowName=suf_web_hisuf&pref=disney_bundle_trio_basic_with_live_tv"
+    },
+    "d8f959aaf11aba1439e98bfe4b37410281446aff8ede1e7d71ab505238f2ca6c": {
+      "fingerprint": "255f369aaa9279ef63c426e1288f9bd71d1544c983e49a567096f550ce261679",
+      "perceptual_hash": "c8000602b204c40c10148026207080a411010cfcc35984b30b6609308518",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-10-11",
+      "captured_at": "2026-12-17T13:33:25.704604+00:00",
+      "source_id": "disney-plus",
+      "item_id": "https://www.disneyplus.com/commerce/billing?pref=espn_unlimited_bundle"
+    },
+    "2556080080a4de98256f0fd2756751149a8c086d707fba5b7e948fdf31b969fb": {
+      "fingerprint": "896731c75af4f1829ec1c7298ae6ff39ea52daad7b97e8c78a571f90f286c71a",
+      "perceptual_hash": "14485b916722ce45a48b6916d22da45a48b6517922d845b20ac416c80460",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:33.880619+00:00",
+      "source_id": "ebay-web",
+      "item_id": "https://www.ebay.com/e/sales-events/us-trading-rw44-paypal-deals?_trkparams=5373%3A0%7C5374%3AFeatured"
+    },
+    "d65b8af43d8e787d8934c720453f0a3103a22cdd5bb3ddb835a0cc02328454ec": {
+      "fingerprint": "c151fccbfebda6f019f23598a60f6f07792fdb20a3575d2908573aad6a40a565",
+      "perceptual_hash": "11205b2160d289a1434b26960d2c1a5054a0a961d2caa59d4b12960d2db0",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:34.481212+00:00",
+      "source_id": "ebay-web",
+      "item_id": "https://www.ebay.com/e/daily-deals/26-rw40-spark-ehi-sfc?_trkparams=5373%3A0%7C5374%3AFeatured"
+    },
+    "9fdc05aa24eeb004a5103ec53fe57b3ee8c9ae642d766c93565630e82241b0b1": {
+      "fingerprint": "f7534a03b486705be5f92e44ec04385685a2818ac2a2a36d1b48e7e3b0a5c2b4",
+      "perceptual_hash": "12905ad16322c645b48b5117ca2e945dc8b1916922d245a084e606600120",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:35.023640+00:00",
+      "source_id": "ebay-web",
+      "item_id": "https://www.ebay.com/e/_electronics/us-26-meta?_trkparams=5373%3A0%7C5374%3AFeatured"
+    },
+    "277a143b137f60c41f19ad82e8c4c846bba74c9ba26e7fe4ef35d4a6b6b11650": {
+      "fingerprint": "8397a514f564483145baa3b1974d6515813f5f6eecb02740f488140dc574f7b2",
+      "perceptual_hash": "2826406f89c2835bd0cc4a6b99e4b291ad2e1a76b6b6682bc954d7a3ad86",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:36.535810+00:00",
+      "source_id": "epic-games-store",
+      "item_id": "https://store.epicgames.com/blog/epic-games-holiday-sale-2026-buyers-guide"
+    },
+    "08b25a026cf541648beaffd63165b1169be01024b39668ed01a807e8826015a5": {
+      "fingerprint": "cc1ce67d8c9fe008e202b170c0d6f330677b554632a3b2a670d4a1708a5d735d",
+      "perceptual_hash": "14a6544e98d30f99269193e30366ccd40d26d24e26494c2b6d54d7a3ad86",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:36.922461+00:00",
+      "source_id": "epic-games-store",
+      "item_id": "https://store.epicgames.com/blog/epic-extras-holiday-sale-free-goodies-guide"
+    },
+    "5a2792542afe586f0755ce7d509e1e6e79e04fe560e1cd658ac922e708a981df": {
+      "fingerprint": "3753bb25cc02fd0093ff92140dc7003a01b2ed03887ffac2525293a3a0161c5d",
+      "perceptual_hash": "76127388673b4eb69f2d9a53b4a1c948929997898e1b3e727774ce5dbb91",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:34:01.787654+00:00",
+      "source_id": "ford",
+      "item_id": "https://www.fromtheroad.ford.com/us/en/home"
+    },
+    "72efaa134b8877fdda8364a804389b31709302cef06a967a7d7b30cf08f6eb6d": {
+      "fingerprint": "af9bab2a3b7ac5edab4344ba0cfa1a7dcba466965753eb82b1fe5fceaefb35c7",
+      "perceptual_hash": "803700fb83cf9f027664fa0ceda1dd830ed3cda79a0e3e0cec21d8339b6c",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:34:02.455059+00:00",
+      "source_id": "ford",
+      "item_id": "https://www.fromtheroad.ford.com/us/en/home"
+    },
+    "10529fe981cbfadf35d3889c723c93d2e98df9c44d3ffb76bff11e65e95966bd": {
+      "fingerprint": "dee80f3c7317a3a17c0c97bc30b04a24915a15bd125527e429c4718abe1e75da",
+      "perceptual_hash": "0e034e47cf834b59812b6abc153cce398cf6196cdad935373b22b6653119",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:34:02.865040+00:00",
+      "source_id": "ford",
+      "item_id": "https://www.fromtheroad.ford.com/us/en/home"
+    },
+    "4bc4f427ab84db3bc1053c152e493bfc735d43d452ae8f1062d9c141ca4c5154": {
+      "fingerprint": "113cfbaf4f332d71b5791c94bf251714f7ab75b7cd72c5ddb2f3ba8e04650151",
+      "perceptual_hash": "32481e3a6cacd971a4c34986d38d273a4e279c6f38b46156c15b40ae00dc",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:52.774916+00:00",
+      "source_id": "glossier",
+      "item_id": "https://www.glossier.com/collections/fragrance"
+    },
+    "ea164973f86191e728784be60dbd01930070d32d32b2970801e9ff119815928c": {
+      "fingerprint": "169647e390b5aae0abcb0e2e7996b012df90c96069d2fb7e35838a53a4863b64",
+      "perceptual_hash": "34636e8adc15ba3b7672dcedf1d9e1b3626fc4dc99b3337626e0cdf1b827",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:54.246186+00:00",
+      "source_id": "glossier",
+      "item_id": "https://www.glossier.com/"
+    },
+    "cc89fb0c39b405e2ef36116e4c453caeab09b822a89f9d7ce4c00e54e462d1be": {
+      "fingerprint": "dc375ddfe9476068acf68352fbfff4004f7856b725190d8aa0fef4bf983ac8c8",
+      "perceptual_hash": "37046ec9d90bb917662ef85de0b9e17362eec7df8f9b1f6277ecedd11b82",
+      "first_seen": "2026-10-03",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:55.224507+00:00",
+      "source_id": "glossier",
+      "item_id": "https://www.glossier.com/"
+    },
+    "4ea9085c491477eb877e32b131e6507d328f12c77d4569ca5cbd47a7a4e5906d": {
+      "fingerprint": "7910f1fbe6e59a431ad89fd17c3ebcce760daaf2e5c23786b62d7c8001daee73",
+      "perceptual_hash": "9800188339467602ecb199621ac5338a5215cd9e9b7d37f84c658dd95b00",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:14.076984+00:00",
+      "source_id": "ikea",
+      "item_id": "https://www.ikea.com/us/en/new/"
+    },
+    "3f8dd16b27d6e035569a65b17c8a0bccc924da92a82e1af5efb8f4556a8e193d": {
+      "fingerprint": "4675910f38328c3f4b327df43ed65ee23e3e0defbf6def78bc2da36ebf8b9063",
+      "perceptual_hash": "98012001038a5984b3095612acc1d19aa3b555e895948b6c8ed4896b4d60",
+      "first_seen": "2026-10-03",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:14.739991+00:00",
+      "source_id": "ikea",
+      "item_id": "https://www.ikea.com/us/en/new/"
+    },
+    "d3ad88407131fbfca6fcbcfd184db0422c081e0ca80affcfc9ba125e3db954fb": {
+      "fingerprint": "2b8d8b9e192f20bf37f2cb8d1558e502b7c91d1072c0136fb284183211eff3dc",
+      "perceptual_hash": "1800c6138654a40b4d0d88ba975d26b22c369e2144d20d84db494e598ca1",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:15.206688+00:00",
+      "source_id": "ikea",
+      "item_id": "https://www.ikea.com/us/en/new/"
+    },
+    "76921d526a64850b8bafa074379eeef312dee8f4394035e6d27a76311f1d6abc": {
+      "fingerprint": "503387a733269e818120c098c1c83583c2c9c8b9104a0d61c85bc43824d85f86",
+      "perceptual_hash": "53dc6588cd369ac924966b2cd24124ca4996932c66c84d90932122c2c584",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:48.732141+00:00",
+      "source_id": "marriott",
+      "item_id": "https://news.marriott.com/news/2026/12/16/marriott-international-announces-technology-and-commercial-leadership-changes"
+    },
+    "38cc08602f5fa99da96b99fd08965dffdbb839845317fe899a8e6e3d5e995433": {
+      "fingerprint": "8d435f6f55e8b928abdff3d51b5bcc5de5a21351eb27def894ea09e9e05a7f26",
+      "perceptual_hash": "1b469e64948948ed921bc133c76b26b70f6e16cc36b87b425a4c946dacc9",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:49.362697+00:00",
+      "source_id": "marriott",
+      "item_id": "https://news.marriott.com/stories/2026/12/eastern-europe-uncovered-culture-coastlines-and-marriott-internationals-focus-on-new-luxury-stays"
+    },
+    "0515ac22115a5a9b35f2b4acd55122041398adcece8b0441a56d88c74f7d48cd": {
+      "fingerprint": "15ba4f64820729eed796d5066a5ef1575d97e7a7a3747d778d67a3ffc4d7e98b",
+      "perceptual_hash": "0a0291c067685e50bca9cb599cb309623a4465d0523196b5233b46f6e212",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:50.093904+00:00",
+      "source_id": "marriott",
+      "item_id": "https://news.marriott.com/"
+    },
+    "55a44601c2747bbe4605867a877b03c78ffaac6b54793daecef385a72ed98387": {
+      "fingerprint": "683e9b86166b9356d0468ea94fd844f813650dfd008224b28897589c06c439db",
+      "perceptual_hash": "78020004e801d231a46700ced989b3d2286088c999832336666ccc9980c0",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:24.844681+00:00",
+      "source_id": "max",
+      "item_id": "https://press.wbd.com/us/brands/hbo-max"
+    },
+    "df627c07eda46dd53b43899b580b578bc5e2f80c46e6628ae8a82ba8f061509e": {
+      "fingerprint": "6a91fadc9e1b79b4ca0ae2533af33cb1cd3bf23b9c55ee427222bd82aa145dd3",
+      "perceptual_hash": "350260840c018b731674e4ccd98933c7624adc9d991a3236624cccd980c0",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:25.624808+00:00",
+      "source_id": "max",
+      "item_id": "https://press.wbd.com/us/brands/hbo-max"
+    },
+    "6e3927bb712d397e76f0c45fd18412c5f8bf0d87a4141e10be20575ebb41ac4c": {
+      "fingerprint": "168b456db3a592e96675f6bf1fc8153cc75ccf93147e736b8126d6bde00637a1",
+      "perceptual_hash": "fe05fc0a70c4e989d3d3a5af4ccd189f334e6698c9779685218501040000",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:26.175731+00:00",
+      "source_id": "max",
+      "item_id": "https://press.wbd.com/us/brands/hbo-max"
+    },
+    "afded20dd768c3e19eb2dd1ce57ff58993e798be4dce039ebe44dcbe8f0b977c": {
+      "fingerprint": "0bbee9b4bbb1c7f1b10ff379ad3767596caa384f57637691a162e771483a9d36",
+      "perceptual_hash": "f7085820bc41d91fc45e499a22328cc9298422b0c492863290b4845eb44e",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-10-11",
+      "captured_at": "2026-12-17T13:33:08.639511+00:00",
+      "source_id": "microsoft-surface",
+      "item_id": "https://www.microsoft.com/en-us/surface"
+    },
+    "63502b19f593147d942ac4a4b0152083695551343237c6a770c93574e6edb58e": {
+      "fingerprint": "bb1f6c16b8b0ece4e2ebb4f8427395c1d1eb4d782e0c89a29b291d6566a54fe6",
+      "perceptual_hash": "0000003000c041820b5f16af0c3e207cc9f983f307e68fcd1f9a3f307e60",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-09-19",
+      "captured_at": "2026-12-17T13:33:10.403295+00:00",
+      "source_id": "microsoft-surface",
+      "item_id": "https://www.microsoft.com/en-us/surface"
+    },
+    "316d02986f88d9db8db2f7fda97d9b207437707672d153e9d20e9bbf7356db18": {
+      "fingerprint": "34ff728a5e4263aa7424afaa46ac699b8741056ea2f8e42945a29e1e43cffc37",
+      "perceptual_hash": "4848cc4bc447c40fc60fe207e043f0e1f9987f583fa61f619ec0f7926700",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-10-03",
+      "captured_at": "2026-12-17T13:33:11.042253+00:00",
+      "source_id": "microsoft-surface",
+      "item_id": "https://www.microsoft.com/en-us/surface"
+    },
+    "08216946f04476fea03e0dcd46e3ddb96f438012b16af62261eb8099deeb99da": {
+      "fingerprint": "fc1452a8611d1f80a7ea786a1e46347b5647953474ce678c3777520544093992",
+      "perceptual_hash": "461286761cec99d4713c6ddc639fc10f1a3a96ccccc4df0726fdcbcc9a91",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:10.345262+00:00",
+      "source_id": "nike",
+      "item_id": "https://www.nike.com/w/gifts-shoes-3b0ufzy7ok"
+    },
+    "97eca3c1300c7d034597358ee74342e78935b1ad726af588edfa9f8546aab463": {
+      "fingerprint": "6cbcf89c88953da48d2a025ea6af2b00764f9d1ed8a92b4d711f7b6c5f12a400",
+      "perceptual_hash": "04ff31fe64fecdfd19ee33f073c063e1b6d16dc0c9c93246e4d145e78b1f",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:11.582654+00:00",
+      "source_id": "nike",
+      "item_id": "https://www.nike.com/w/gifts-clothing-3b0ufz6ymx6"
+    },
+    "ef53fc4619b7d7fc17af592e76ece1c7c6ffa2e33f3ef8e2718ab701d18083a9": {
+      "fingerprint": "f13d46ad71fcf58c91321f01f4147954f6b04dd6022ea85a9e07f843e7168ade",
+      "perceptual_hash": "463b830f016820d310f6214c46b88d601a6066c9c8c7179c2e307cc4c991",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:12.741644+00:00",
+      "source_id": "nike",
+      "item_id": "https://www.nike.com/w/gifts-accessories-equipment-3b0ufzawwpw"
+    },
+    "3470ad94a7e8033b38c65788a733c0558a4bc813a1fc79377461bbb5541a72f9": {
+      "fingerprint": "7a3fc7986589407cd9275ffde64a38ef6cfdf9683c361d78408548dabb2a70b1",
+      "perceptual_hash": "3400366c6dd95bb1b36664cdb1a2491f2636ac4d58d3b1a76668c9b1840b",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:29.337754+00:00",
+      "source_id": "nintendo",
+      "item_id": "https://www.nintendo.com/us/"
+    },
+    "db286aae87927da30f84a14a04a88a66cf2fded70bee83b0c54f8cbc23a15891": {
+      "fingerprint": "f3caac3e825864c603dbc4dc0af62935a648abbb5affdeec42a5cc650a3bf8c1",
+      "perceptual_hash": "00038002e889543366818867926724cc49d862b896630cc60b94b31aad34",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:30.558149+00:00",
+      "source_id": "nintendo",
+      "item_id": "https://www.nintendo.com/us/"
+    },
+    "6e7df28978e7f4f22f026e6068be33b4dcf610af3652e6db10e628e42ff8153b": {
+      "fingerprint": "d51be5f383e6a8d6a54db859644db39820163ef6d470fe43e2617f56d7971d1f",
+      "perceptual_hash": "0f7013c00e049b75bf23a908db4727108343d2c1aca13d65b50fa52dc86b",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:34:00.931701+00:00",
+      "source_id": "rivian",
+      "item_id": "https://rivian.com/stories"
+    },
+    "9249a3585b8690dbf0bce235d3e08a4757775ecc39aa1af30277a85e741ae252": {
+      "fingerprint": "424fa4c420e545f798dcfda894005a20d5cce0fd1b8208d0a09617b7d147c59f",
+      "perceptual_hash": "3c077e06cd039a8f751c6db9df738ce7b9d9a393beb33ce65ccb38d80e45",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:59.391732+00:00",
+      "source_id": "rivian",
+      "item_id": "https://rivian.com/stories"
+    },
+    "135d29f6d08b9429b9c22dd1eb2d3775f4d8cf9d3985ccf9c267294b701245af": {
+      "fingerprint": "060971d3d98d419ec7f83ea7d4a4e2e16a62cc051a51c45ba801570f844fea26",
+      "perceptual_hash": "2c1b0d92788cfcd9dca3b9293a630d87c90dca18f704ff2cee6d5e5cbc39",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:59.920648+00:00",
+      "source_id": "rivian",
+      "item_id": "https://rivian.com/stories"
+    },
+    "4f0f77fa3654b5d6b93cfc208fa8c5790e66d76361d7d64e34c44346774ff7ad": {
+      "fingerprint": "a07ca92c8ebb504d271709899c11cfce4b5181fe73c8ad2d25392f9eac0cf08a",
+      "perceptual_hash": "db29f1536327396c96d92d3059e2b2c85996d3a5b0b4b400000080000000",
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:19.678512+00:00",
+      "source_id": "spotify",
+      "item_id": "https://open.spotify.com/"
+    },
+    "1808b52cfedc815f058a98e4c6c1d6e116d68580fd4851802d083ad64f295b40": {
+      "fingerprint": "821babd4870a46b65c93a1ad43e6481e0c62de54c9d31cabe69fc73c7add13a2",
+      "perceptual_hash": "b6019302b9077306c515a32f655999ad24ce09b62e7999b3e694d3060ec4",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:39.210644+00:00",
+      "source_id": "starbucks",
+      "item_id": "https://www.starbucks.com/menu/product/41197/iced"
+    },
+    "b792d64b4c6b983175e5e80f7fd6cea312768cb841f2e0cf143e52afa79b8cd7": {
+      "fingerprint": "6e2d72b3b1f007be3ef8e667bd5c66d498a26710b1d14128160f362efc812ea4",
+      "perceptual_hash": "1320593143a287048e890d101a2034a068a0d241a443008c811c023a8470",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:40.574554+00:00",
+      "source_id": "starbucks",
+      "item_id": "https://www.starbucks.com/menu/product/41029/iced"
+    },
+    "55fdc39ec92d9920884af732b31ba3c90247fce09733382efca0558b02be0e5b": {
+      "fingerprint": "af5e601766620040486b7ddcac4a6cf29d3108c5fe8252c6585dd6f7c834ff6f",
+      "perceptual_hash": "40000040090069010c045c08fa0878a43808d043a086d10f023c043808f0",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:41.374601+00:00",
+      "source_id": "starbucks",
+      "item_id": "https://www.starbucks.com/menu/product/41047/hot"
+    },
+    "e8b1bff850828cd5a1a2604f6b03706c41b70edeca6e1959d375e3990fde6fe1": {
+      "fingerprint": "bd877ba0311f58191011add7e55848f9eb8c244cf18d976c7b66e99a34a78956",
+      "perceptual_hash": "f0bbb3136ebb77272f0d173827712f226b67164c4e99453bc875b1a46551",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:29.963114+00:00",
+      "source_id": "xbox",
+      "item_id": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/"
+    },
+    "1a15941867d2c1b062c54307d05594e252f8cf5b4d506d4381a533d9afc9657e": {
+      "fingerprint": "ce5fca483811e8cee49cb591e41c8643b37d2079e033a73d5c58bbb86bafd973",
+      "perceptual_hash": "f7332b475b49b30be799c93b9873326e6599cedb8f950e6a1cc43dd07cd9",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:31.304112+00:00",
+      "source_id": "xbox",
+      "item_id": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/"
+    },
+    "c37b5d3dc002439dcbf9050f58d71baa5020caa1cfe06d2cef4c4f2e23887caa": {
+      "fingerprint": "75db00f2e6fea3c17d22c013e3772a0fd0225c8bf5921aa0ea0e0dd5b7f9f41f",
+      "perceptual_hash": "f088e912f054f0b9616a4a6eece36cc8d981f1936224c6c995136898d935",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "last_changed": "2026-12-17",
+      "captured_at": "2026-12-17T13:33:32.177123+00:00",
+      "source_id": "xbox",
+      "item_id": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/"
+    }
+  }
+}
