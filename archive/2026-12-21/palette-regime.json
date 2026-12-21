@@ -1,0 +1,85 @@
+{
+  "neutral_share": 0.5796,
+  "median_chroma": 0.0295,
+  "mean_lightness": 0.5514,
+  "warm_share": 0.7529,
+  "cool_share": 0.2471,
+  "mean_contrast": 0.5275,
+  "mean_palette_size": 4.22,
+  "monochrome_share": 0.6957,
+  "muted_share": 0.8352,
+  "electric_share": 0.1648,
+  "dominant_regime": "high-contrast mixed palettes",
+  "top_pairs": [
+    {
+      "colors": [
+        "#4D613A",
+        "#67774A"
+      ],
+      "score": 0.2915
+    },
+    {
+      "colors": [
+        "#BA6970",
+        "#EBA0AD"
+      ],
+      "score": 0.2053
+    },
+    {
+      "colors": [
+        "#434D35",
+        "#67774A"
+      ],
+      "score": 0.1727
+    },
+    {
+      "colors": [
+        "#434D35",
+        "#4D613A"
+      ],
+      "score": 0.1727
+    },
+    {
+      "colors": [
+        "#810001",
+        "#B51010"
+      ],
+      "score": 0.1697
+    },
+    {
+      "colors": [
+        "#AD9D6F",
+        "#BDA2B5"
+      ],
+      "score": 0.127
+    },
+    {
+      "colors": [
+        "#95737A",
+        "#BDA2B5"
+      ],
+      "score": 0.1235
+    },
+    {
+      "colors": [
+        "#95737A",
+        "#AD9D6F"
+      ],
+      "score": 0.1235
+    },
+    {
+      "colors": [
+        "#47642A",
+        "#8E856D"
+      ],
+      "score": 0.1231
+    },
+    {
+      "colors": [
+        "#793D4D",
+        "#EBA0AD"
+      ],
+      "score": 0.1187
+    }
+  ]
+}
