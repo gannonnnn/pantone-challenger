@@ -1,0 +1,610 @@
+{
+  "date": "2026-12-26",
+  "state": "review_only",
+  "methodology_version": "1.6.1",
+  "registry_version": "2026.09-v1.6.1",
+  "panel_declared": 58,
+  "sources_attempted": 58,
+  "sources_captured": 33,
+  "sources_with_eligible_evidence": 24,
+  "domains_covered": 9,
+  "sectors_covered": 18,
+  "stages_covered": 2,
+  "benchmark_sources": 22,
+  "discovery_sources": 2,
+  "challenger": [],
+  "undercurrent": {
+    "hex": "#8E6D4C",
+    "oklab": [
+      0.5594677399251294,
+      0.02573449854794066,
+      0.057626496994877985
+    ],
+    "oklch": [
+      0.5594677399251294,
+      0.06311162786218275,
+      65.93570044351691
+    ],
+    "family_label": "Brown",
+    "creative_name": "CULTURAL SIGNAL BROWN",
+    "evidence": [
+      {
+        "source_id": "publisher:dezeen-rss",
+        "source_name": "Dezeen",
+        "domain": "design_interiors",
+        "sector": "design publishing",
+        "signal_stage": "distribution",
+        "scale_class": "large_commercial",
+        "panel_type": "discovery",
+        "region_id": "dezeen-rss-item-003",
+        "region_path": "private-evidence:dezeen-rss-item-003",
+        "local_hex": "#8E6D4C",
+        "local_oklab": [
+          0.5594677399251294,
+          0.02573449854794066,
+          0.057626496994877985
+        ],
+        "distance_to_candidate": 0.0,
+        "local_share": 0.2835042934946039,
+        "source_vote": 1.0,
+        "evidence_confidence": 0.9,
+        "page_title": "Scott Brownrigg transforms Singapore cinema into \"library-plex\"",
+        "source_url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+        "rights_mode": "analyze_only",
+        "largest_component_share": 0.2147469008264463,
+        "spatial_coverage": 0.875,
+        "observed_pixel": true,
+        "registry_source_id": "dezeen-rss",
+        "creator_id": "",
+        "item_id": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+        "campaign_id": "",
+        "identity_verified": false,
+        "temporal_status": "eligible_current",
+        "published_at": "Sat, 26 Dec 2026 06:00:00 +0000",
+        "captured_at": "2026-12-26T13:30:22.407254+00:00"
+      },
+      {
+        "source_id": "apple-music-charts",
+        "source_name": "Apple Music Charts",
+        "domain": "audience_intent",
+        "sector": "music",
+        "signal_stage": "attention",
+        "scale_class": "large_commercial",
+        "panel_type": "discovery",
+        "region_id": "apple-music-charts-f01-r01",
+        "region_path": "private-evidence:apple-music-charts-f01-r01",
+        "local_hex": "#80745C",
+        "local_oklab": [
+          0.5633521199972629,
+          0.0036782752419198816,
+          0.03806805365239335
+        ],
+        "distance_to_candidate": 0.0297337871965719,
+        "local_share": 0.12466772993088783,
+        "source_vote": 1.0,
+        "evidence_confidence": 0.6843629891231233,
+        "page_title": "\u200eTop Music Charts: Songs, Playlists, Albums, Videos - Apple Music",
+        "source_url": "https://music.apple.com/us/new/top-charts",
+        "rights_mode": "analyze_only",
+        "largest_component_share": 0.05080213903743316,
+        "spatial_coverage": 0.625,
+        "observed_pixel": true,
+        "registry_source_id": "apple-music-charts",
+        "creator_id": "apple-music-charts",
+        "item_id": "https://music.apple.com/us/new/top-charts",
+        "campaign_id": "",
+        "identity_verified": true,
+        "temporal_status": "eligible_observed_attention",
+        "published_at": "",
+        "captured_at": "2026-12-26T13:31:20.453218+00:00"
+      }
+    ],
+    "source_count": 2,
+    "domain_count": 2,
+    "sector_count": 2,
+    "stage_count": 2,
+    "scale_count": 1,
+    "benchmark_count": 0,
+    "discovery_count": 2,
+    "current_usage_score": 39.69671770087498,
+    "emergence_score": 29.44,
+    "undercurrent_score": 85.0,
+    "mainstream_score": 79.16666666666666,
+    "novelty": 0.0,
+    "adoption_velocity": 0.0,
+    "cross_domain_spread": 0.2857142857142857,
+    "cross_stage_convergence": 0.6666666666666666,
+    "small_large_diversity": 0.5,
+    "evidence_quality": 0.7921814945615617,
+    "top_source_weight": 0.5,
+    "top_domain_weight": 0.5,
+    "top_platform_weight": 0.5,
+    "score_margin": 0.0,
+    "trend_state": "calibration",
+    "uncertainty": 0.7071067811865475,
+    "historical_days": 4,
+    "matched_dates": [],
+    "display_hex_source_id": "publisher:dezeen-rss",
+    "color_integrity": {
+      "display_hex_is_observed": true,
+      "all_local_hex_observed": true,
+      "cluster_diameter": 0.029734,
+      "mean_component_share": 0.132775,
+      "minimum_component_share": 0.050802,
+      "mean_spatial_coverage": 0.75,
+      "representative_source_id": "publisher:dezeen-rss"
+    },
+    "comparison": {
+      "valid": false,
+      "method": "paired_benchmark_equal_domain_prevalence_v1",
+      "comparable_days": 0,
+      "observed_benchmark_actors": 22,
+      "stable_benchmark_actors": 0,
+      "current_prevalence": null,
+      "prior_prevalence": null,
+      "change_percentage_points": null,
+      "relative_lift": null,
+      "pairs": [],
+      "note": "Sample prevalence; missing sources excluded in pairs. Not a population estimate."
+    },
+    "item_count": 3,
+    "verified_source_count": 1
+  },
+  "mainstream_leader": {
+    "hex": "#B0B3BA",
+    "oklab": [
+      0.7664861688406228,
+      -0.00048736704238455664,
+      -0.010477649150318902
+    ],
+    "oklch": [
+      0.7664861688406228,
+      0.010488977945976485,
+      267.336810852386
+    ],
+    "family_label": "Light Gray",
+    "creative_name": "Light Gray",
+    "evidence": [
+      {
+        "source_id": "samsung",
+        "source_name": "Samsung",
+        "domain": "technology",
+        "sector": "consumer technology",
+        "signal_stage": "distribution",
+        "scale_class": "large_commercial",
+        "panel_type": "benchmark",
+        "region_id": "samsung-f01-r02",
+        "region_path": "private-evidence:samsung-f01-r02",
+        "local_hex": "#BCB8C7",
+        "local_oklab": [
+          0.7904637651149474,
+          0.010076161389606542,
+          -0.018876688725391055
+        ],
+        "distance_to_candidate": 0.0275146710285916,
+        "local_share": 0.07002997002997002,
+        "source_vote": 1.0,
+        "evidence_confidence": 0.9199999999999999,
+        "page_title": "Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US",
+        "source_url": "https://www.samsung.com/us/",
+        "rights_mode": "analyze_only",
+        "largest_component_share": 0.010454545454545454,
+        "spatial_coverage": 0.8125,
+        "observed_pixel": true,
+        "registry_source_id": "samsung",
+        "creator_id": "samsung",
+        "item_id": "https://www.samsung.com/us/",
+        "campaign_id": "",
+        "identity_verified": true,
+        "temporal_status": "eligible_changed_today",
+        "published_at": "",
+        "captured_at": "2026-12-26T13:30:46.248189+00:00"
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "source_name": "Dezeen",
+        "domain": "design_interiors",
+        "sector": "design publishing",
+        "signal_stage": "distribution",
+        "scale_class": "large_commercial",
+        "panel_type": "discovery",
+        "region_id": "dezeen-rss-item-001",
+        "region_path": "private-evidence:dezeen-rss-item-001",
+        "local_hex": "#B0B3BA",
+        "local_oklab": [
+          0.7664861688406228,
+          -0.00048736704238455664,
+          -0.010477649150318902
+        ],
+        "distance_to_candidate": 0.0,
+        "local_share": 0.1476160245915333,
+        "source_vote": 1.0,
+        "evidence_confidence": 0.9,
+        "page_title": "Edward McCann Architects transforms 1980s garage into light-filled artist's studio",
+        "source_url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+        "rights_mode": "analyze_only",
+        "largest_component_share": 0.0684400826446281,
+        "spatial_coverage": 0.75,
+        "observed_pixel": true,
+        "registry_source_id": "dezeen-rss",
+        "creator_id": "",
+        "item_id": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+        "campaign_id": "",
+        "identity_verified": false,
+        "temporal_status": "eligible_current",
+        "published_at": "Sat, 26 Dec 2026 11:00:00 +0000",
+        "captured_at": "2026-12-26T13:30:22.406346+00:00"
+      },
+      {
+        "source_id": "apple-music-charts",
+        "source_name": "Apple Music Charts",
+        "domain": "audience_intent",
+        "sector": "music",
+        "signal_stage": "attention",
+        "scale_class": "large_commercial",
+        "panel_type": "discovery",
+        "region_id": "apple-music-charts-f01-r02",
+        "region_path": "private-evidence:apple-music-charts-f01-r02",
+        "local_hex": "#C0B2B1",
+        "local_oklab": [
+          0.7750104098443867,
+          0.01492405596262808,
+          0.006168638955191708
+        ],
+        "distance_to_candidate": 0.02423372755936129,
+        "local_share": 0.08603982892274793,
+        "source_vote": 1.0,
+        "evidence_confidence": 0.6834620032681128,
+        "page_title": "\u200eTop Music Charts: Songs, Playlists, Albums, Videos - Apple Music",
+        "source_url": "https://music.apple.com/us/new/top-charts",
+        "rights_mode": "analyze_only",
+        "largest_component_share": 0.016012396694214875,
+        "spatial_coverage": 1.0,
+        "observed_pixel": true,
+        "registry_source_id": "apple-music-charts",
+        "creator_id": "apple-music-charts",
+        "item_id": "https://music.apple.com/us/new/top-charts",
+        "campaign_id": "",
+        "identity_verified": true,
+        "temporal_status": "eligible_observed_attention",
+        "published_at": "",
+        "captured_at": "2026-12-26T13:31:21.093947+00:00"
+      }
+    ],
+    "source_count": 3,
+    "domain_count": 3,
+    "sector_count": 3,
+    "stage_count": 2,
+    "scale_count": 1,
+    "benchmark_count": 1,
+    "discovery_count": 2,
+    "current_usage_score": 44.635331087688584,
+    "emergence_score": 33.22,
+    "undercurrent_score": 69.16666666666667,
+    "mainstream_score": 81.25,
+    "novelty": 0.0,
+    "adoption_velocity": 0.0,
+    "cross_domain_spread": 0.42857142857142855,
+    "cross_stage_convergence": 0.6666666666666666,
+    "small_large_diversity": 0.5,
+    "evidence_quality": 0.8344873344227043,
+    "top_source_weight": 0.3333333333333333,
+    "top_domain_weight": 0.3333333333333333,
+    "top_platform_weight": 0.3333333333333333,
+    "score_margin": 0.0,
+    "trend_state": "calibration",
+    "uncertainty": 0.5773502691896258,
+    "historical_days": 4,
+    "matched_dates": [],
+    "display_hex_source_id": "publisher:dezeen-rss",
+    "color_integrity": {
+      "display_hex_is_observed": true,
+      "all_local_hex_observed": true,
+      "cluster_diameter": 0.029826,
+      "mean_component_share": 0.031636,
+      "minimum_component_share": 0.010455,
+      "mean_spatial_coverage": 0.854167,
+      "representative_source_id": "publisher:dezeen-rss"
+    },
+    "comparison": {
+      "valid": false,
+      "method": "paired_benchmark_equal_domain_prevalence_v1",
+      "comparable_days": 0,
+      "observed_benchmark_actors": 22,
+      "stable_benchmark_actors": 0,
+      "current_prevalence": null,
+      "prior_prevalence": null,
+      "change_percentage_points": null,
+      "relative_lift": null,
+      "pairs": [],
+      "note": "Sample prevalence; missing sources excluded in pairs. Not a population estimate."
+    },
+    "item_count": 3,
+    "verified_source_count": 2
+  },
+  "usage_leader": {
+    "hex": "#221E1D",
+    "oklab": [
+      0.23918361749780997,
+      0.005357791120820382,
+      0.0036547284828701287
+    ],
+    "oklch": [
+      0.23918361749780997,
+      0.006485596809688675,
+      34.29920584133498
+    ],
+    "family_label": "Charcoal",
+    "creative_name": "Charcoal",
+    "evidence": [
+      {
+        "source_id": "adobe",
+        "source_name": "Adobe",
+        "domain": "technology",
+        "sector": "creative software",
+        "signal_stage": "distribution",
+        "scale_class": "large_commercial",
+        "panel_type": "benchmark",
+        "region_id": "adobe-f02-r01",
+        "region_path": "private-evidence:adobe-f02-r01",
+        "local_hex": "#201D1A",
+        "local_oklab": [
+          0.23301447772642683,
+          0.002806237468954545,
+          0.006760265438202323
+        ],
+        "distance_to_candidate": 0.007362952623652083,
+        "local_share": 0.045454545454545456,
+        "source_vote": 1.0,
+        "evidence_confidence": 0.9125000000000001,
+        "page_title": "Welcome to the Adobe Blog",
+        "source_url": "https://blog.adobe.com/",
+        "rights_mode": "analyze_only",
+        "largest_component_share": 0.022198731501057084,
+        "spatial_coverage": 0.6875,
+        "observed_pixel": true,
+        "registry_source_id": "adobe",
+        "creator_id": "adobe",
+        "item_id": "https://blog.adobe.com/",
+        "campaign_id": "",
+        "identity_verified": true,
+        "temporal_status": "eligible_changed_today",
+        "published_at": "",
+        "captured_at": "2026-12-26T13:30:26.824610+00:00"
+      },
+      {
+        "source_id": "publisher:dezeen-rss",
+        "source_name": "Dezeen",
+        "domain": "design_interiors",
+        "sector": "design publishing",
+        "signal_stage": "distribution",
+        "scale_class": "large_commercial",
+        "panel_type": "discovery",
+        "region_id": "dezeen-rss-item-004",
+        "region_path": "private-evidence:dezeen-rss-item-004",
+        "local_hex": "#221E1D",
+        "local_oklab": [
+          0.23918361749780997,
+          0.005357791120820382,
+          0.0036547284828701287
+        ],
+        "distance_to_candidate": 0.0,
+        "local_share": 0.31394299842961676,
+        "source_vote": 1.0,
+        "evidence_confidence": 0.9,
+        "page_title": "Merry Christmas from Dezeen!",
+        "source_url": "https://www.dezeen.com/2026/12/25/merry-christmas-dezeen-2026/",
+        "rights_mode": "analyze_only",
+        "largest_component_share": 0.3744834710743802,
+        "spatial_coverage": 1.0,
+        "observed_pixel": true,
+        "registry_source_id": "dezeen-rss",
+        "creator_id": "",
+        "item_id": "https://www.dezeen.com/2026/12/25/merry-christmas-dezeen-2026/",
+        "campaign_id": "",
+        "identity_verified": false,
+        "temporal_status": "eligible_current",
+        "published_at": "Fri, 25 Dec 2026 06:00:00 +0000",
+        "captured_at": "2026-12-26T13:30:22.407562+00:00"
+      },
+      {
+        "source_id": "apple-music-charts",
+        "source_name": "Apple Music Charts",
+        "domain": "audience_intent",
+        "sector": "music",
+        "signal_stage": "attention",
+        "scale_class": "large_commercial",
+        "panel_type": "discovery",
+        "region_id": "apple-music-charts-f01-r01",
+        "region_path": "private-evidence:apple-music-charts-f01-r01",
+        "local_hex": "#1B1E22",
+        "local_oklab": [
+          0.23360853450532224,
+          -0.0022214598365354193,
+          -0.008651744106903309
+        ],
+        "distance_to_candidate": 0.015491154348548393,
+        "local_share": 0.10383439659755449,
+        "source_vote": 1.0,
+        "evidence_confidence": 0.6843629891231233,
+        "page_title": "\u200eTop Music Charts: Songs, Playlists, Albums, Videos - Apple Music",
+        "source_url": "https://music.apple.com/us/new/top-charts",
+        "rights_mode": "analyze_only",
+        "largest_component_share": 0.06350267379679145,
+        "spatial_coverage": 0.625,
+        "observed_pixel": true,
+        "registry_source_id": "apple-music-charts",
+        "creator_id": "apple-music-charts",
+        "item_id": "https://music.apple.com/us/new/top-charts",
+        "campaign_id": "",
+        "identity_verified": true,
+        "temporal_status": "eligible_observed_attention",
+        "published_at": "",
+        "captured_at": "2026-12-26T13:31:20.453218+00:00"
+      }
+    ],
+    "source_count": 3,
+    "domain_count": 3,
+    "sector_count": 3,
+    "stage_count": 2,
+    "scale_count": 1,
+    "benchmark_count": 1,
+    "discovery_count": 2,
+    "current_usage_score": 48.07685498928797,
+    "emergence_score": 33.21,
+    "undercurrent_score": 69.16666666666667,
+    "mainstream_score": 81.25,
+    "novelty": 0.0,
+    "adoption_velocity": 0.0,
+    "cross_domain_spread": 0.42857142857142855,
+    "cross_stage_convergence": 0.6666666666666666,
+    "small_large_diversity": 0.5,
+    "evidence_quality": 0.8322876630410412,
+    "top_source_weight": 0.3333333333333333,
+    "top_domain_weight": 0.3333333333333333,
+    "top_platform_weight": 0.3333333333333333,
+    "score_margin": 0.0,
+    "trend_state": "calibration",
+    "uncertainty": 0.5773502691896258,
+    "historical_days": 4,
+    "matched_dates": [],
+    "display_hex_source_id": "publisher:dezeen-rss",
+    "color_integrity": {
+      "display_hex_is_observed": true,
+      "all_local_hex_observed": true,
+      "cluster_diameter": 0.016222,
+      "mean_component_share": 0.153395,
+      "minimum_component_share": 0.022199,
+      "mean_spatial_coverage": 0.770833,
+      "representative_source_id": "publisher:dezeen-rss"
+    },
+    "comparison": {
+      "valid": false,
+      "method": "paired_benchmark_equal_domain_prevalence_v1",
+      "comparable_days": 0,
+      "observed_benchmark_actors": 22,
+      "stable_benchmark_actors": 0,
+      "current_prevalence": null,
+      "prior_prevalence": null,
+      "change_percentage_points": null,
+      "relative_lift": null,
+      "pairs": [],
+      "note": "Sample prevalence; missing sources excluded in pairs. Not a population estimate."
+    },
+    "item_count": 5,
+    "verified_source_count": 2
+  },
+  "runner_ups": [],
+  "palette_regime": {
+    "neutral_share": 0.6082,
+    "median_chroma": 0.0239,
+    "mean_lightness": 0.5477,
+    "warm_share": 0.6488,
+    "cool_share": 0.3512,
+    "mean_contrast": 0.5293,
+    "mean_palette_size": 4.3,
+    "monochrome_share": 0.7391,
+    "muted_share": 0.7243,
+    "electric_share": 0.2757,
+    "dominant_regime": "high-contrast mixed palettes",
+    "top_pairs": [
+      {
+        "colors": [
+          "#4D613A",
+          "#67774A"
+        ],
+        "score": 0.2915
+      },
+      {
+        "colors": [
+          "#434D35",
+          "#67774A"
+        ],
+        "score": 0.1727
+      },
+      {
+        "colors": [
+          "#434D35",
+          "#4D613A"
+        ],
+        "score": 0.1727
+      },
+      {
+        "colors": [
+          "#273E4B",
+          "#7B85B6"
+        ],
+        "score": 0.1712
+      },
+      {
+        "colors": [
+          "#7C543F",
+          "#FEB737"
+        ],
+        "score": 0.1698
+      },
+      {
+        "colors": [
+          "#810001",
+          "#B51010"
+        ],
+        "score": 0.1697
+      },
+      {
+        "colors": [
+          "#7C543F",
+          "#986542"
+        ],
+        "score": 0.1418
+      },
+      {
+        "colors": [
+          "#986542",
+          "#FEB737"
+        ],
+        "score": 0.1418
+      },
+      {
+        "colors": [
+          "#09051A",
+          "#505FCE"
+        ],
+        "score": 0.1175
+      },
+      {
+        "colors": [
+          "#2C2D51",
+          "#554233"
+        ],
+        "score": 0.1111
+      }
+    ]
+  },
+  "palette_pair": {
+    "colors": [
+      "#4D613A",
+      "#67774A"
+    ],
+    "score": 0.2915
+  },
+  "blocking_reasons": [],
+  "review_reasons": [
+    "Coverage is sufficient for baseline learning but not public publication: 24/58 sources versus a ready threshold of 32.",
+    "Only 2 signal stages were covered; public-ready target is 3.",
+    "Historical baseline is warming: 4/7 prior valid days.",
+    "No public Challenger is selected during calibration."
+  ],
+  "baseline_days": 4,
+  "recurrence": {},
+  "reports": {
+    "runtime_elapsed_seconds": "91.119",
+    "current_evidence_sources": "11",
+    "observation_date_basis": "Live capture date in the configured timezone; dated items use the stated current window.",
+    "runtime_timed_out_sources": "0",
+    "runtime_status_counts": "{'captured': 33, 'error': 3, 'no_eligible_region': 22}",
+    "color_truth": "passed",
+    "color_truth_swatches_checked": "326",
+    "stage_diagnostics": "{\"creation\": {\"attempted_sources\": 9, \"captured_sources\": 4, \"admitted_sources\": 0, \"current_sources\": 0, \"undated_sources\": [\"droga5\", \"kvadrat\", \"rca-graduate-show\", \"wieden-kennedy\"], \"stale_sources\": [], \"collection_failures\": [{\"source_id\": \"itch-newest\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"maharam\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"musicbrainz-new-albums\", \"status\": \"error\"}, {\"source_id\": \"ogilvy\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"pentagram\", \"status\": \"no_eligible_region\"}], \"admission\": [{\"source_id\": \"droga5\", \"region_id\": \"droga5-f01-r01\", \"registry_source_id\": \"droga5\", \"signal_stage\": \"creation\", \"source_url\": \"https://droga5.com/work/15088\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 0, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"droga5\", \"region_id\": \"droga5-f01-r02\", \"registry_source_id\": \"droga5\", \"signal_stage\": \"creation\", \"source_url\": \"https://droga5.com/work/coors-light-coors-light\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 1, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"kvadrat\", \"region_id\": \"kvadrat-f01-r01\", \"registry_source_id\": \"kvadrat\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.kvadrat.dk/en/products/sales-material\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 3, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"kvadrat\", \"region_id\": \"kvadrat-f01-r02\", \"registry_source_id\": \"kvadrat\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.kvadrat.dk/en/products/roller-blinds-textiles\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"kvadrat\", \"region_id\": \"kvadrat-f01-r03\", \"registry_source_id\": \"kvadrat\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.kvadrat.dk/en/products/roller-blinds-hardware\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"rca-graduate-show\", \"region_id\": \"rca-graduate-show-f02-r01\", \"registry_source_id\": \"rca-graduate-show\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.rca.ac.uk/news-and-events/\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 2, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"rca-graduate-show\", \"region_id\": \"rca-graduate-show-f02-r02\", \"registry_source_id\": \"rca-graduate-show\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.rca.ac.uk/news-and-events/news/fashion-is-art-anna-deller-yee-met-gala-collaboration-mugler/\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"rca-graduate-show\", \"region_id\": \"rca-graduate-show-f02-r03\", \"registry_source_id\": \"rca-graduate-show\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.rca.ac.uk/news-and-events/news/creating-space-for-research-to-unfold-with-teal-triggs/\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"wieden-kennedy\", \"region_id\": \"wieden-kennedy-f01-r01\", \"registry_source_id\": \"wieden-kennedy\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.wk.com/work/lego-everybody-wants-a-piece\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"wieden-kennedy\", \"region_id\": \"wieden-kennedy-f01-r02\", \"registry_source_id\": \"wieden-kennedy\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.wk.com/work/doordash-not-that-dramatic\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"wieden-kennedy\", \"region_id\": \"wieden-kennedy-f01-r03\", \"registry_source_id\": \"wieden-kennedy\", \"signal_stage\": \"creation\", \"source_url\": \"https://www.wk.com/work/absolut-tabasco\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}]}, \"distribution\": {\"attempted_sources\": 43, \"captured_sources\": 27, \"admitted_sources\": 23, \"current_sources\": 10, \"undated_sources\": [\"american-express\", \"apple\", \"chase\", \"coca-cola\", \"disney-plus\", \"ebay-web\", \"epic-games-store\", \"glossier\", \"london-design-festival\", \"nike\", \"nycxdesign\", \"rivian\", \"samsung\", \"starbucks\"], \"stale_sources\": [\"creative-boom-rss\", \"itunes-new-music\"], \"collection_failures\": [{\"source_id\": \"adidas\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"chairish\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"delta\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"depop\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"etsy-web\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"ford\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"herman-miller\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"its-nice-that-rss\", \"status\": \"error\"}, {\"source_id\": \"itunes-new-films\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"lululemon\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"netflix\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"playstation\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"sephora\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"uniqlo\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"west-elm\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"zara\", \"status\": \"no_eligible_region\"}], \"admission\": [{\"source_id\": \"adobe\", \"region_id\": \"adobe-f02-r01\", \"registry_source_id\": \"adobe\", \"signal_stage\": \"distribution\", \"source_url\": \"https://blog.adobe.com/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"airbnb\", \"region_id\": \"airbnb-f02-r01\", \"registry_source_id\": \"airbnb\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.airbnb.com/\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"airbnb\", \"region_id\": \"airbnb-f02-r02\", \"registry_source_id\": \"airbnb\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.airbnb.com/the-most-wishlisted-homes-for-a-winter-escape\", \"temporal_status\": \"baseline_only_stale\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Benchmark creative is 18 days old and can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"airbnb\", \"region_id\": \"airbnb-f02-r03\", \"registry_source_id\": \"airbnb\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.airbnb.com/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"american-express\", \"region_id\": \"american-express-f02-r01\", \"registry_source_id\": \"american-express\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.americanexpress.com/en-us/newsroom/\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"american-express\", \"region_id\": \"american-express-f02-r02\", \"registry_source_id\": \"american-express\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.americanexpress.com/en-us/newsroom/\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"american-express\", \"region_id\": \"american-express-f02-r03\", \"registry_source_id\": \"american-express\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.americanexpress.com/en-us/newsroom/\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"apple\", \"region_id\": \"apple-f01-r01\", \"registry_source_id\": \"apple\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.apple.com/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 0, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"apple\", \"region_id\": \"apple-f01-r02\", \"registry_source_id\": \"apple\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.apple.com/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 0, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"apple\", \"region_id\": \"apple-f01-r03\", \"registry_source_id\": \"apple\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.apple.com/\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 1, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"benjamin-moore\", \"region_id\": \"benjamin-moore-f01-r01\", \"registry_source_id\": \"benjamin-moore\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.benjaminmoore.com/en-us/paint-colors\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"benjamin-moore\", \"region_id\": \"benjamin-moore-f01-r02\", \"registry_source_id\": \"benjamin-moore\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.benjaminmoore.com/en-us/paint-colors\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"benjamin-moore\", \"region_id\": \"benjamin-moore-f01-r03\", \"registry_source_id\": \"benjamin-moore\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.benjaminmoore.com/en-us/paint-colors\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"chase\", \"region_id\": \"chase-f02-r01\", \"registry_source_id\": \"chase\", \"signal_stage\": \"distribution\", \"source_url\": \"https://secure.chase.com/web/oao/application/card?cfgCode=PREAPPROVEDCONCC_REACT&flowVersion=REACT&cellCode=6MP6&jp_aid_a=T_88267&jp_aid_p=chasehome_3/trip1#/origination/preapproved/index/index\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 3, \"reasons\": [\"Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"chase\", \"region_id\": \"chase-f02-r02\", \"registry_source_id\": \"chase\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.chase.com/personal/investments/advisor-contact-form/int?jp_aid_a=T_102665&jp_aid_p=chasehome_3/trip2\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 2, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"chase\", \"region_id\": \"chase-f02-r03\", \"registry_source_id\": \"chase\", \"signal_stage\": \"distribution\", \"source_url\": \"https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred?CELL=6VFQ&jp_aid_a=T_101387&jp_aid_p=chasehome_3/trip3\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"coca-cola\", \"region_id\": \"coca-cola-f01-r01\", \"registry_source_id\": \"coca-cola\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.coca-cola.com/us/en/offerings/holiday-caravan\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"coca-cola\", \"region_id\": \"coca-cola-f01-r02\", \"registry_source_id\": \"coca-cola\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.coca-cola.com/us/en/offerings/holiday\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 3, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"publisher:creative-boom-rss\", \"region_id\": \"creative-boom-rss-item-001\", \"registry_source_id\": \"creative-boom-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list/\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Dated evidence is 9 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:creative-boom-rss\", \"region_id\": \"creative-boom-rss-item-002\", \"registry_source_id\": \"creative-boom-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language/\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Dated evidence is 9 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:creative-boom-rss\", \"region_id\": \"creative-boom-rss-item-003\", \"registry_source_id\": \"creative-boom-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Dated evidence is 9 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:creative-boom-rss\", \"region_id\": \"creative-boom-rss-item-004\", \"registry_source_id\": \"creative-boom-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.creativeboom.com/news/founding-partners-launch/\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Dated evidence is 10 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:creative-boom-rss\", \"region_id\": \"creative-boom-rss-item-005\", \"registry_source_id\": \"creative-boom-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Dated evidence is 10 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:creative-boom-rss\", \"region_id\": \"creative-boom-rss-item-006\", \"registry_source_id\": \"creative-boom-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Dated evidence is 10 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:creative-boom-rss\", \"region_id\": \"creative-boom-rss-item-007\", \"registry_source_id\": \"creative-boom-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Dated evidence is 10 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:creative-boom-rss\", \"region_id\": \"creative-boom-rss-item-008\", \"registry_source_id\": \"creative-boom-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.creativeboom.com/inspiration/not-taking-everything-quite-so-seriously-inside-sqwasheds-bold-comic-book-collages/\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Dated evidence is 10 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:dezeen-rss\", \"region_id\": \"dezeen-rss-item-001\", \"registry_source_id\": \"dezeen-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/\", \"temporal_status\": \"eligible_current\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 5, \"reasons\": [\"Evidence date is within the 2-day current window.\"]}, {\"source_id\": \"publisher:dezeen-rss\", \"region_id\": \"dezeen-rss-item-002\", \"registry_source_id\": \"dezeen-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.dezeen.com/2026/12/26/best-hotels-2026-review/\", \"temporal_status\": \"eligible_current\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 6, \"reasons\": [\"Evidence date is within the 2-day current window.\"]}, {\"source_id\": \"publisher:dezeen-rss\", \"region_id\": \"dezeen-rss-item-003\", \"registry_source_id\": \"dezeen-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/\", \"temporal_status\": \"eligible_current\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 5, \"reasons\": [\"Evidence date is within the 2-day current window.\"]}, {\"source_id\": \"publisher:dezeen-rss\", \"region_id\": \"dezeen-rss-item-004\", \"registry_source_id\": \"dezeen-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.dezeen.com/2026/12/25/merry-christmas-dezeen-2026/\", \"temporal_status\": \"eligible_current\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 3, \"reasons\": [\"Evidence date is within the 2-day current window.\"]}, {\"source_id\": \"publisher:dezeen-rss\", \"region_id\": \"dezeen-rss-item-005\", \"registry_source_id\": \"dezeen-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/\", \"temporal_status\": \"eligible_current\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 7, \"reasons\": [\"Evidence date is within the 2-day current window.\"]}, {\"source_id\": \"publisher:dezeen-rss\", \"region_id\": \"dezeen-rss-item-006\", \"registry_source_id\": \"dezeen-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/\", \"temporal_status\": \"eligible_current\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 7, \"reasons\": [\"Evidence date is within the 2-day current window.\"]}, {\"source_id\": \"publisher:dezeen-rss\", \"region_id\": \"dezeen-rss-item-007\", \"registry_source_id\": \"dezeen-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/\", \"temporal_status\": \"eligible_current\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 7, \"reasons\": [\"Evidence date is within the 2-day current window.\"]}, {\"source_id\": \"publisher:dezeen-rss\", \"region_id\": \"dezeen-rss-item-008\", \"registry_source_id\": \"dezeen-rss\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/\", \"temporal_status\": \"eligible_current\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 7, \"reasons\": [\"Evidence date is within the 2-day current window.\"]}, {\"source_id\": \"disney-plus\", \"region_id\": \"disney-plus-f01-r01\", \"registry_source_id\": \"disney-plus\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.disneyplus.com/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 3, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"disney-plus\", \"region_id\": \"disney-plus-f01-r02\", \"registry_source_id\": \"disney-plus\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.disneyplus.com/commerce/billing?pref=disney_bundle_trio_basic_with_live_tv&hitsFlowName=suf_web_hisuf\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"disney-plus\", \"region_id\": \"disney-plus-f01-r03\", \"registry_source_id\": \"disney-plus\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.disneyplus.com/commerce/billing?pref=espn_unlimited_bundle\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 2, \"reasons\": [\"Only a minor image change was observed; no new creative is established.\"]}, {\"source_id\": \"ebay-web\", \"region_id\": \"ebay-web-f01-r01\", \"registry_source_id\": \"ebay-web\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.ebay.com/e/sales-events/us-trading-rw44-paypal-deals?_trkparams=5373%3A0%7C5374%3AFeatured\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 1, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"ebay-web\", \"region_id\": \"ebay-web-f01-r02\", \"registry_source_id\": \"ebay-web\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.ebay.com/e/daily-deals/26-rw40-spark-ehi-sfc?_trkparams=5373%3A0%7C5374%3AFeatured\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"ebay-web\", \"region_id\": \"ebay-web-f01-r03\", \"registry_source_id\": \"ebay-web\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.ebay.com/e/_electronics/us-26-meta?_trkparams=5373%3A0%7C5374%3AFeatured\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 2, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"epic-games-store\", \"region_id\": \"epic-games-store-f02-r01\", \"registry_source_id\": \"epic-games-store\", \"signal_stage\": \"distribution\", \"source_url\": \"https://store.epicgames.com/blog/epic-games-holiday-sale-2026-buyers-guide\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"epic-games-store\", \"region_id\": \"epic-games-store-f02-r02\", \"registry_source_id\": \"epic-games-store\", \"signal_stage\": \"distribution\", \"source_url\": \"https://store.epicgames.com/blog/epic-extras-holiday-sale-free-goodies-guide\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"glossier\", \"region_id\": \"glossier-f02-r01\", \"registry_source_id\": \"glossier\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.glossier.com/\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"glossier\", \"region_id\": \"glossier-f02-r02\", \"registry_source_id\": \"glossier\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.glossier.com/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"glossier\", \"region_id\": \"glossier-f02-r03\", \"registry_source_id\": \"glossier\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.glossier.com/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 4, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"ikea\", \"region_id\": \"ikea-f01-r01\", \"registry_source_id\": \"ikea\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.ikea.com/us/en/new/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"ikea\", \"region_id\": \"ikea-f01-r02\", \"registry_source_id\": \"ikea\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.ikea.com/us/en/new/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 4, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"ikea\", \"region_id\": \"ikea-f01-r03\", \"registry_source_id\": \"ikea\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.ikea.com/us/en/new/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"publisher:itunes-new-music\", \"region_id\": \"itunes-new-music-item-001\", \"registry_source_id\": \"itunes-new-music\", \"signal_stage\": \"distribution\", \"source_url\": \"https://music.apple.com/us/album/new-music-single/1528817760?uo=4\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Dated evidence is 2272 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:itunes-new-music\", \"region_id\": \"itunes-new-music-item-002\", \"registry_source_id\": \"itunes-new-music\", \"signal_stage\": \"distribution\", \"source_url\": \"https://music.apple.com/us/album/new-music/1206583441?uo=4\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Dated evidence is 3585 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:itunes-new-music\", \"region_id\": \"itunes-new-music-item-003\", \"registry_source_id\": \"itunes-new-music\", \"signal_stage\": \"distribution\", \"source_url\": \"https://music.apple.com/us/album/recomposed-by-max-richter-vivaldi-the-four-seasons/1440744386?uo=4\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 3, \"reasons\": [\"Dated evidence is 4742 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:itunes-new-music\", \"region_id\": \"itunes-new-music-item-004\", \"registry_source_id\": \"itunes-new-music\", \"signal_stage\": \"distribution\", \"source_url\": \"https://music.apple.com/us/album/from-sleep/1440771769?uo=4\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Dated evidence is 4131 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:itunes-new-music\", \"region_id\": \"itunes-new-music-item-005\", \"registry_source_id\": \"itunes-new-music\", \"signal_stage\": \"distribution\", \"source_url\": \"https://music.apple.com/us/album/in-a-time-lapse/1440772612?uo=4\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Dated evidence is 5107 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:itunes-new-music\", \"region_id\": \"itunes-new-music-item-006\", \"registry_source_id\": \"itunes-new-music\", \"signal_stage\": \"distribution\", \"source_url\": \"https://music.apple.com/us/album/divenire/1452504769?uo=4\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Dated evidence is 7299 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:itunes-new-music\", \"region_id\": \"itunes-new-music-item-007\", \"registry_source_id\": \"itunes-new-music\", \"signal_stage\": \"distribution\", \"source_url\": \"https://music.apple.com/us/album/una-mattina/1440762051?uo=4\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Dated evidence is 8395 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"publisher:itunes-new-music\", \"region_id\": \"itunes-new-music-item-008\", \"registry_source_id\": \"itunes-new-music\", \"signal_stage\": \"distribution\", \"source_url\": \"https://music.apple.com/us/album/orph%C3%A9e/1440775286?uo=4\", \"temporal_status\": \"context_only_stale\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Dated evidence is 3753 days old; the allowed current window is 2 days.\"]}, {\"source_id\": \"london-design-festival\", \"region_id\": \"london-design-festival-f02-r01\", \"registry_source_id\": \"london-design-festival\", \"signal_stage\": \"distribution\", \"source_url\": \"https://londondesignfestival.com/programme?tab=map\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"london-design-festival\", \"region_id\": \"london-design-festival-f02-r02\", \"registry_source_id\": \"london-design-festival\", \"signal_stage\": \"distribution\", \"source_url\": \"https://londondesignfestival.com/stories/a-first-look-at-ldf26\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"london-design-festival\", \"region_id\": \"london-design-festival-f02-r03\", \"registry_source_id\": \"london-design-festival\", \"signal_stage\": \"distribution\", \"source_url\": \"https://londondesignfestival.com/gdf-london\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 3, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"marriott\", \"region_id\": \"marriott-f02-r01\", \"registry_source_id\": \"marriott\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.marriott.com/news/2026/12/18/hoteles-estelar-and-marriott-international-announce-landmark-agreement-to-debut-marriott-hotels-in-cartagena-colombia\", \"temporal_status\": \"baseline_only_stale\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Benchmark creative is 8 days old and can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"marriott\", \"region_id\": \"marriott-f02-r02\", \"registry_source_id\": \"marriott\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.marriott.com/stories/2026/12/in-the-workplace-and-around-the-world-marriotts-impact-on-people-and-places-receives-top-recognitions-in-2026\", \"temporal_status\": \"baseline_only_stale\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Benchmark creative is 5 days old and can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"marriott\", \"region_id\": \"marriott-f02-r03\", \"registry_source_id\": \"marriott\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.marriott.com/\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"max\", \"region_id\": \"max-f02-r01\", \"registry_source_id\": \"max\", \"signal_stage\": \"distribution\", \"source_url\": \"https://press.wbd.com/us/brands/hbo-max\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 2, \"reasons\": [\"Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"max\", \"region_id\": \"max-f02-r02\", \"registry_source_id\": \"max\", \"signal_stage\": \"distribution\", \"source_url\": \"https://press.wbd.com/us/brands/hbo-max\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative is unchanged; it can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"max\", \"region_id\": \"max-f02-r03\", \"registry_source_id\": \"max\", \"signal_stage\": \"distribution\", \"source_url\": \"https://press.wbd.com/us/brands/hbo-max\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"microsoft-surface\", \"region_id\": \"microsoft-surface-f01-r01\", \"registry_source_id\": \"microsoft-surface\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.microsoft.com/en-us/surface\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Only a minor image change was observed; no new creative is established.\"]}, {\"source_id\": \"microsoft-surface\", \"region_id\": \"microsoft-surface-f01-r02\", \"registry_source_id\": \"microsoft-surface\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.microsoft.com/en-us/surface\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Only a minor image change was observed; no new creative is established.\"]}, {\"source_id\": \"microsoft-surface\", \"region_id\": \"microsoft-surface-f01-r03\", \"registry_source_id\": \"microsoft-surface\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.microsoft.com/en-us/surface\", \"temporal_status\": \"baseline_only_unchanged\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Only a minor image change was observed; no new creative is established.\"]}, {\"source_id\": \"nike\", \"region_id\": \"nike-f01-r01\", \"registry_source_id\": \"nike\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.nike.com/w/training-gym-shoes-58jtozy7ok\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"nike\", \"region_id\": \"nike-f01-r02\", \"registry_source_id\": \"nike\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.nike.com/w/womens-training-gym-58jtoz5e1x6\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"nike\", \"region_id\": \"nike-f01-r03\", \"registry_source_id\": \"nike\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.nike.com/w/mens-training-gym-58jtoznik1\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"nintendo\", \"region_id\": \"nintendo-f01-r01\", \"registry_source_id\": \"nintendo\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.nintendo.com/us/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"nintendo\", \"region_id\": \"nintendo-f01-r02\", \"registry_source_id\": \"nintendo\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.nintendo.com/us/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 6, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"nintendo\", \"region_id\": \"nintendo-f01-r03\", \"registry_source_id\": \"nintendo\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.nintendo.com/us/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"nycxdesign\", \"region_id\": \"nycxdesign-f02-r01\", \"registry_source_id\": \"nycxdesign\", \"signal_stage\": \"distribution\", \"source_url\": \"https://nycxdesign.org/festival\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 2, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"nycxdesign\", \"region_id\": \"nycxdesign-f02-r02\", \"registry_source_id\": \"nycxdesign\", \"signal_stage\": \"distribution\", \"source_url\": \"https://nycxdesign.org/welcome\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"nycxdesign\", \"region_id\": \"nycxdesign-f02-r03\", \"registry_source_id\": \"nycxdesign\", \"signal_stage\": \"distribution\", \"source_url\": \"https://officeinsight.com/officenewswire/nycxdesign-fuels-305m-economic-growth-champions-design-globally/\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"rivian\", \"region_id\": \"rivian-f02-r01\", \"registry_source_id\": \"rivian\", \"signal_stage\": \"distribution\", \"source_url\": \"https://rivian.com/stories\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"rivian\", \"region_id\": \"rivian-f02-r02\", \"registry_source_id\": \"rivian\", \"signal_stage\": \"distribution\", \"source_url\": \"https://rivian.com/stories\", \"temporal_status\": \"baseline_only_stale\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Benchmark creative is 4 days old and can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"rivian\", \"region_id\": \"rivian-f02-r03\", \"registry_source_id\": \"rivian\", \"signal_stage\": \"distribution\", \"source_url\": \"https://rivian.com/stories\", \"temporal_status\": \"baseline_only_stale\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 2, \"reasons\": [\"Benchmark creative is 5 days old and can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"samsung\", \"region_id\": \"samsung-f01-r01\", \"registry_source_id\": \"samsung\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.samsung.com/us/offer/holiday/\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 2, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"samsung\", \"region_id\": \"samsung-f01-r02\", \"registry_source_id\": \"samsung\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.samsung.com/us/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 1, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"spotify\", \"region_id\": \"spotify-f01-r01\", \"registry_source_id\": \"spotify\", \"signal_stage\": \"distribution\", \"source_url\": \"https://open.spotify.com/\", \"temporal_status\": \"eligible_changed_today\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative changed since its prior fingerprint; the change is current distribution evidence.\"]}, {\"source_id\": \"starbucks\", \"region_id\": \"starbucks-f01-r01\", \"registry_source_id\": \"starbucks\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.starbucks.com/menu/product/41197/iced\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"starbucks\", \"region_id\": \"starbucks-f01-r02\", \"registry_source_id\": \"starbucks\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.starbucks.com/menu/product/41029/iced\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 3, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"starbucks\", \"region_id\": \"starbucks-f01-r03\", \"registry_source_id\": \"starbucks\", \"signal_stage\": \"distribution\", \"source_url\": \"https://www.starbucks.com/menu/product/41047/hot\", \"temporal_status\": \"calibration_only_undated\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Undated benchmark creative may seed calibration but cannot prove emergence until a prior fingerprint exists.\"]}, {\"source_id\": \"xbox\", \"region_id\": \"xbox-f02-r01\", \"registry_source_id\": \"xbox\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/\", \"temporal_status\": \"baseline_only_stale\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 4, \"reasons\": [\"Benchmark creative is 5 days old and can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"xbox\", \"region_id\": \"xbox-f02-r02\", \"registry_source_id\": \"xbox\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/\", \"temporal_status\": \"baseline_only_stale\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 7, \"reasons\": [\"Benchmark creative is 8 days old and can inform baseline or mainstream usage only.\"]}, {\"source_id\": \"xbox\", \"region_id\": \"xbox-f02-r03\", \"registry_source_id\": \"xbox\", \"signal_stage\": \"distribution\", \"source_url\": \"https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/\", \"temporal_status\": \"baseline_only_stale\", \"baseline_eligible\": true, \"current_eligible\": false, \"kept_swatches\": 5, \"reasons\": [\"Benchmark creative is 9 days old and can inform baseline or mainstream usage only.\"]}]}, \"attention\": {\"attempted_sources\": 6, \"captured_sources\": 2, \"admitted_sources\": 1, \"current_sources\": 1, \"undated_sources\": [\"apple-music-charts\", \"steam-top-sellers\"], \"stale_sources\": [], \"collection_failures\": [{\"source_id\": \"artic-open-access\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"kickstarter-design\", \"status\": \"no_eligible_region\"}, {\"source_id\": \"met-open-access\", \"status\": \"error\"}, {\"source_id\": \"product-hunt-trending\", \"status\": \"no_eligible_region\"}], \"admission\": [{\"source_id\": \"apple-music-charts\", \"region_id\": \"apple-music-charts-f01-r01\", \"registry_source_id\": \"apple-music-charts\", \"signal_stage\": \"attention\", \"source_url\": \"https://music.apple.com/us/new/top-charts\", \"temporal_status\": \"eligible_observed_attention\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 6, \"reasons\": [\"Ranked chart appearance was recorded with item links and ranks at capture time. This is not a release date or proof of increasing attention.\"]}, {\"source_id\": \"apple-music-charts\", \"region_id\": \"apple-music-charts-f01-r02\", \"registry_source_id\": \"apple-music-charts\", \"signal_stage\": \"attention\", \"source_url\": \"https://music.apple.com/us/new/top-charts\", \"temporal_status\": \"eligible_observed_attention\", \"baseline_eligible\": true, \"current_eligible\": true, \"kept_swatches\": 5, \"reasons\": [\"Ranked chart appearance was recorded with item links and ranks at capture time. This is not a release date or proof of increasing attention.\"]}, {\"source_id\": \"apple-music-charts\", \"region_id\": \"apple-music-charts-f01-r03\", \"registry_source_id\": \"apple-music-charts\", \"signal_stage\": \"attention\", \"source_url\": \"https://music.apple.com/us/new/top-charts\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 6, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}, {\"source_id\": \"steam-top-sellers\", \"region_id\": \"steam-top-sellers-f01-r01\", \"registry_source_id\": \"steam-top-sellers\", \"signal_stage\": \"attention\", \"source_url\": \"https://store.steampowered.com/charts/topselling/US\", \"temporal_status\": \"context_only_undated\", \"baseline_eligible\": false, \"current_eligible\": false, \"kept_swatches\": 3, \"reasons\": [\"Discovery, creation, or art evidence needs a dated cultural event.\"]}]}}"
+  },
+  "baseline_compatibility_key": "cohort-evidence-v2-dates161"
+}
