@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-27",
+  "state": "review_only",
+  "baseline_eligible": true,
+  "baseline_reason": "Admitted observations passed collection quality and pre-score integrity.",
+  "methodology_version": "1.6.1",
+  "registry_version": "2026.09-v1.6.1",
+  "public_files": [
+    "caption.txt",
+    "color-integrity.json",
+    "evidence-admission.json",
+    "evidence-ledger.json",
+    "feed-alt-text.txt",
+    "manifest.json",
+    "observations.json",
+    "palette-regime.json",
+    "result.json",
+    "review-summary.md",
+    "review-summary.png",
+    "stage-diagnostics.json",
+    "story-alt-text.txt",
+    "workflow-state.txt"
+  ],
+  "private_artifact_path": "/home/runner/work/pantone-challenger/pantone-challenger/.work/2026-12-27",
+  "baseline_compatibility_key": "cohort-evidence-v2-dates161",
+  "validated_sha256": {
+    "result.json": "42f31f1223f32cb790520b038ca6b024d0f7aa6e4ec933858b11e8624b96ab88",
+    "observations.json": "21b0f198f2c99f9e52f051ce5fbe195e82c8714dc60c3933f5c8c988e82113e6",
+    "evidence-admission.json": "a23558fa0918f917fce0ae28ec8385279f0535627fd336c3e0d7e125cc59b5ca",
+    "evidence-ledger.json": "2ae148107e8ea86e61b9c55637b5e167d4c8c466b921e5e1944cfb248f403069"
+  }
+}
